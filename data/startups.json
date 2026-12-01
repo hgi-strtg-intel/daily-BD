@@ -1,82 +1,82 @@
 {
-  "updated": "2026-11-20 16:52",
+  "updated": "2026-12-01 18:55",
   "items": [
     {
-      "title": "Industrial monitoring startup BrightAI closes $97M investment",
-      "url": "https://siliconangle.com/2026/11/19/industrial-monitoring-startup-brightai-closes-97m-investment/",
+      "title": "After 8 years bootstrapped, Visium bags $9M to scale its sovereign biopharma AI agents",
+      "url": "https://siliconangle.com/2026/12/01/after-8-years-bootstrapped-visium-bags-9m-in-funding-to-scale-its-sovereign-biopharma-ai-agents/",
       "source": "SiliconANGLE",
-      "date": "11/20",
-      "insight": "산업용 설비 이상 감지 AI, 시리즈A서 970억원 조달",
-      "takeaway": "산업용 설비 이상 감지 AI, 시리즈A서 970억원 조달",
+      "date": "12/01",
+      "insight": "8년 부트스트랩 끝에 외부 투자 첫 유치, 주권형 바이오AI 확장",
+      "takeaway": "8년 부트스트랩 끝에 외부 투자 첫 유치, 주권형 바이오AI 확장",
       "bullets": [
-        "Smith Point Capital이 시리즈A 라운드 주도",
-        "산업 기업의 오작동 장비 탐지 솔루션 제공",
-        "97M달러 투자 유치로 성장 가속화"
+        "스위스 AI 스타트업 Visium, 900만 달러 첫 외부 투자 유치",
+        "8년간 외부 자본 없이 선별 고객 대상 운영해온 이력",
+        "실험실 업무 혁신 목적의 주권형 AI 에이전트 개발"
       ]
     },
     {
-      "title": "Medical AI startup Boltz raises $110M to speed up small molecule research",
-      "url": "https://siliconangle.com/2026/11/19/medical-ai-startup-boltz-raises-110m-to-speed-up-small-molecule-research/",
+      "title": "Satellite developer Kepler raises $430M in funding",
+      "url": "https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/",
       "source": "SiliconANGLE",
-      "date": "11/19",
-      "insight": "소분자 신약 연구 가속화 AI 스타트업, 1,100억원 시리즈A 완료",
-      "takeaway": "소분자 신약 연구 가속화 AI 스타트업, 1,100억원 시리즈A 완료",
+      "date": "12/01",
+      "insight": "위성 통신 스타트업 Kepler, 4억3천만 달러 대규모 투자 유치",
+      "takeaway": "위성 통신 스타트업 Kepler, 4억3천만 달러 대규모 투자 유치",
       "bullets": [
-        "Bessemer가 시리즈A 투자 주도",
-        "제약 연구자 대상 AI 모델 개발 전문",
-        "소분자 연구 속도 향상이 핵심 목표"
+        "Georgian 주도로 4억 3,000만 달러 펀딩 클로즈",
+        "캐나다 인프라 은행·General Catalyst 등 참여",
+        "위성 개발사로 대규모 성장 자본 확보"
       ]
     },
     {
-      "title": "Enterprise AI is pushing cloud infrastructure beyond the GPU",
-      "url": "https://siliconangle.com/2026/11/19/enterprise-ai-pushing-cloud-infrastructure-beyond-gpu-kubeconna/",
+      "title": "Satelyx closes Headline Asia-led round to bring a Raspberry Pi-style model to space",
+      "url": "https://siliconangle.com/2026/11/30/satelyx-closes-headline-asia-led-round-to-bring-a-raspberry-pi-style-model-to-space/",
       "source": "SiliconANGLE",
-      "date": "11/19",
-      "insight": "엔터프라이즈 AI 확산으로 GPU 넘어선 새 인프라 수요 부상",
-      "takeaway": "엔터프라이즈 AI 확산으로 GPU 넘어선 새 인프라 수요 부상",
+      "date": "12/01",
+      "insight": "라즈베리파이형 소형 우주 인프라 모델로 시장 진입 시도",
+      "takeaway": "라즈베리파이형 소형 우주 인프라 모델로 시장 진입 시도",
       "bullets": [
-        "초기 AI 투자는 GPU 확보에 집중됐음",
-        "기업 AI 도입이 새로운 인프라 요구 창출",
-        "클라우드 인프라가 GPU 중심에서 다각화 중"
+        "Headline Asia 주도 전략적 투자 유치(금액 미공개)",
+        "우주용 라즈베리파이 스타일 모델 도입 목표",
+        "우주 인프라 스타트업 Satelyx가 주인공"
       ]
     },
     {
-      "title": "What we learned from Nvidia’s first earnings call without Jensen Huang",
-      "url": "https://siliconangle.com/2026/11/19/what-we-learned-from-nvidias-first-earnings-call-without-jensen-huang/",
+      "title": "AI-optimized processor startup Nuvacore to raise $200M+ in funding",
+      "url": "https://siliconangle.com/2026/11/30/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/",
       "source": "SiliconANGLE",
-      "date": "11/19",
-      "insight": "젠슨 황 없는 엔비디아 실적 콜, 매출 전년비 2배 이상 성장",
-      "takeaway": "젠슨 황 없는 엔비디아 실적 콜, 매출 전년비 2배 이상 성장",
+      "date": "11/30",
+      "insight": "데이터센터용 AI 최적화 CPU 스타트업, 2억 달러+ 시리즈A 임박",
+      "takeaway": "데이터센터용 AI 최적화 CPU 스타트업, 2억 달러+ 시리즈A 임박",
       "bullets": [
-        "분기 매출이 전년 대비 두 배 이상 증가",
-        "Vera Rubin 칩 플랫폼 관련 성과 언급",
-        "젠슨 황 불참 첫 실적 콜에도 호실적 기록"
+        "Coatue 주도 2억 달러 이상 시리즈A 마무리 단계",
+        "데이터센터용 AI 최적화 CPU 개발 스타트업",
+        "AI 연산 수요 맞춤형 프로세서로 차별화 시도"
       ]
     },
     {
-      "title": "China-based AI robotics biotech firm MegaRobo raises $200M to accelerate scientific discovery",
-      "url": "https://siliconangle.com/2026/11/19/china-based-ai-robotics-biotech-firm-megarobo-raises-200m-to-accelerate-scientific-discovery/",
+      "title": "What to expect during AWS re:Invent: Join theCUBE Dec. 1–4",
+      "url": "https://siliconangle.com/2026/11/30/what-to-expect-during-aws-reinvent-join-thecube-awsreinvent/",
       "source": "SiliconANGLE",
-      "date": "11/19",
-      "insight": "중국 AI 로보틱스 바이오 기업 MegaRobo, 2,000억원 유치",
-      "takeaway": "중국 AI 로보틱스 바이오 기업 MegaRobo, 2,000억원 유치",
+      "date": "11/30",
+      "insight": "AWS re:Invent에서 프로덕션 AI·에이전트 엔터프라이즈 과제 집중 조명",
+      "takeaway": "AWS re:Invent에서 프로덕션 AI·에이전트 엔터프라이즈 과제 집중 조명",
       "bullets": [
-        "생명과학 자동화 인프라 확장에 투자 집중",
-        "핵심 기술 고도화 및 과학적 발견 가속 목표",
-        "200M달러 신규 펀딩으로 성장 드라이브"
+        "AWS re:Invent 12월 1~4일 개최 예정",
+        "프로덕션 AI가 프로토타입과 다른 엔터프라이즈 과제 제기",
+        "AI 에이전트의 기업 전사 적용 문제 논의 예고"
       ]
     },
     {
-      "title": "Nodal Networks raises $11.3M to solve global shipping bottlenecks",
-      "url": "https://siliconangle.com/2026/11/19/nodal-networks-raises-11-3m-to-solve-global-shipping-bottlenecks/",
+      "title": "Rival Security raises $10M to charge customers only when its agents succeed",
+      "url": "https://siliconangle.com/2026/11/30/rival-security-is-a-10m-security-startup-that-only-charges-customers-when-its-agents-succeed/",
       "source": "SiliconANGLE",
-      "date": "11/19",
-      "insight": "컨테이너 터미널 AI 의사결정 네트워크로 글로벌 물류 병목 해소",
-      "takeaway": "컨테이너 터미널 AI 의사결정 네트워크로 글로벌 물류 병목 해소",
+      "date": "11/30",
+      "insight": "성과 기반 과금 모델로 사이버보안 ROI 불확실성 정면 돌파",
+      "takeaway": "성과 기반 과금 모델로 사이버보안 ROI 불확실성 정면 돌파",
       "bullets": [
-        "11.3M달러 시드 펀딩 조달 완료",
-        "전 세계 해운 컨테이너 터미널 관리 대상",
-        "AI 기반 의사결정 네트워크가 핵심 솔루션"
+        "Rival Security, 1,000만 달러 투자 유치",
+        "AI 에이전트 성공 시에만 고객에게 비용 청구하는 모델",
+        "기존 보안 도구의 불분명한 ROI 문제를 차별화 포인트로 활용"
       ]
     }
   ]
