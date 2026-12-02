@@ -1,82 +1,43 @@
 {
-  "updated": "2026-12-01 18:55",
+  "updated": "2026-12-03 01:46",
   "items": [
     {
-      "title": "After 8 years bootstrapped, Visium bags $9M to scale its sovereign biopharma AI agents",
-      "url": "https://siliconangle.com/2026/12/01/after-8-years-bootstrapped-visium-bags-9m-in-funding-to-scale-its-sovereign-biopharma-ai-agents/",
+      "title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+      "url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
       "source": "SiliconANGLE",
       "date": "12/01",
-      "insight": "8년 부트스트랩 끝에 외부 투자 첫 유치, 주권형 바이오AI 확장",
-      "takeaway": "8년 부트스트랩 끝에 외부 투자 첫 유치, 주권형 바이오AI 확장",
+      "insight": "창업 1년 만에 7조원 가치, 엔터프라이즈 AI 데이터 보호 시장 과열",
+      "takeaway": "창업 1년 만에 7조원 가치, 엔터프라이즈 AI 데이터 보호 시장 과열",
       "bullets": [
-        "스위스 AI 스타트업 Visium, 900만 달러 첫 외부 투자 유치",
-        "8년간 외부 자본 없이 선별 고객 대상 운영해온 이력",
-        "실험실 업무 혁신 목적의 주권형 AI 에이전트 개발"
+        "2024년 창업, 2.5억 달러 조달·70억 달러 밸류에이션",
+        "AI 대비 엔터프라이즈 데이터 보호 플랫폼",
+        "신시장 진출 및 M&A에 자금 활용 예정"
       ]
     },
     {
-      "title": "Satellite developer Kepler raises $430M in funding",
-      "url": "https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/",
+      "title": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet",
+      "url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
       "source": "SiliconANGLE",
       "date": "12/01",
-      "insight": "위성 통신 스타트업 Kepler, 4억3천만 달러 대규모 투자 유치",
-      "takeaway": "위성 통신 스타트업 Kepler, 4억3천만 달러 대규모 투자 유치",
+      "insight": "5개월 만에 재차 대규모 조달, 로봇 건설 시장 투자 열기 고조",
+      "takeaway": "5개월 만에 재차 대규모 조달, 로봇 건설 시장 투자 열기 고조",
       "bullets": [
-        "Georgian 주도로 4억 3,000만 달러 펀딩 클로즈",
-        "캐나다 인프라 은행·General Catalyst 등 참여",
-        "위성 개발사로 대규모 성장 자본 확보"
+        "2.9억 달러 신규 조달, 기업가치 29억 달러",
+        "5개월 이내 연속 대형 펀딩 달성",
+        "로봇 건설 장비 플리트 확장에 자금 투입"
       ]
     },
     {
-      "title": "Satelyx closes Headline Asia-led round to bring a Raspberry Pi-style model to space",
-      "url": "https://siliconangle.com/2026/11/30/satelyx-closes-headline-asia-led-round-to-bring-a-raspberry-pi-style-model-to-space/",
+      "title": "AWS buys into DuckDB’s big idea: Not every analytics job needs a cluster",
+      "url": "https://siliconangle.com/2026/12/01/duckdb-aws-make-case-single-node-analytics-ducklabs-cubeconversations/",
       "source": "SiliconANGLE",
       "date": "12/01",
-      "insight": "라즈베리파이형 소형 우주 인프라 모델로 시장 진입 시도",
-      "takeaway": "라즈베리파이형 소형 우주 인프라 모델로 시장 진입 시도",
+      "insight": "AWS가 단일 노드 분석엔진 DuckDB에 투자, 클러스터 패러다임 도전",
+      "takeaway": "AWS가 단일 노드 분석엔진 DuckDB에 투자, 클러스터 패러다임 도전",
       "bullets": [
-        "Headline Asia 주도 전략적 투자 유치(금액 미공개)",
-        "우주용 라즈베리파이 스타일 모델 도입 목표",
-        "우주 인프라 스타트업 Satelyx가 주인공"
-      ]
-    },
-    {
-      "title": "AI-optimized processor startup Nuvacore to raise $200M+ in funding",
-      "url": "https://siliconangle.com/2026/11/30/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/",
-      "source": "SiliconANGLE",
-      "date": "11/30",
-      "insight": "데이터센터용 AI 최적화 CPU 스타트업, 2억 달러+ 시리즈A 임박",
-      "takeaway": "데이터센터용 AI 최적화 CPU 스타트업, 2억 달러+ 시리즈A 임박",
-      "bullets": [
-        "Coatue 주도 2억 달러 이상 시리즈A 마무리 단계",
-        "데이터센터용 AI 최적화 CPU 개발 스타트업",
-        "AI 연산 수요 맞춤형 프로세서로 차별화 시도"
-      ]
-    },
-    {
-      "title": "What to expect during AWS re:Invent: Join theCUBE Dec. 1–4",
-      "url": "https://siliconangle.com/2026/11/30/what-to-expect-during-aws-reinvent-join-thecube-awsreinvent/",
-      "source": "SiliconANGLE",
-      "date": "11/30",
-      "insight": "AWS re:Invent에서 프로덕션 AI·에이전트 엔터프라이즈 과제 집중 조명",
-      "takeaway": "AWS re:Invent에서 프로덕션 AI·에이전트 엔터프라이즈 과제 집중 조명",
-      "bullets": [
-        "AWS re:Invent 12월 1~4일 개최 예정",
-        "프로덕션 AI가 프로토타입과 다른 엔터프라이즈 과제 제기",
-        "AI 에이전트의 기업 전사 적용 문제 논의 예고"
-      ]
-    },
-    {
-      "title": "Rival Security raises $10M to charge customers only when its agents succeed",
-      "url": "https://siliconangle.com/2026/11/30/rival-security-is-a-10m-security-startup-that-only-charges-customers-when-its-agents-succeed/",
-      "source": "SiliconANGLE",
-      "date": "11/30",
-      "insight": "성과 기반 과금 모델로 사이버보안 ROI 불확실성 정면 돌파",
-      "takeaway": "성과 기반 과금 모델로 사이버보안 ROI 불확실성 정면 돌파",
-      "bullets": [
-        "Rival Security, 1,000만 달러 투자 유치",
-        "AI 에이전트 성공 시에만 고객에게 비용 청구하는 모델",
-        "기존 보안 도구의 불분명한 ROI 문제를 차별화 포인트로 활용"
+        "DuckDB는 단일 머신 최대 성능 오픈소스 분석 엔진",
+        "AWS가 DuckDB의 아이디어에 투자 참여",
+        "10년 이상 지속된 클러스터 확장 패러다임에 반기"
       ]
     }
   ]
