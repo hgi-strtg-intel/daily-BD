@@ -1,21 +1,21 @@
 {
-  "asOf": "2026-12-03",
-  "updated": "2026-12-03 01:46",
-  "fx": "환율 2026-12-02 · 시장환율   1 USD = ₩1,325.82   |   1 USD = 18,300.00 IDR   |   1 IDR = ₩0.07245",
+  "asOf": "2026-12-04",
+  "updated": "2026-12-04 19:38",
+  "fx": "환율 2026-12-04 · 시장환율   1 USD = ₩1,322.12   |   1 USD = 18,400.00 IDR   |   1 IDR = ₩0.07185",
   "attentionItems": [
     {
       "company": "차바이오텍",
-      "text": "차바이오텍이 상환전환우선주 소각을 결정했다.",
-      "impact": "우선주 소각으로 자본구조 변화 발생. 추가 자금조달 계획과의 연계 여부가 당사 지분 희석 리스크에 직접 영향.",
-      "level": "mid",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125900597"
+      "text": "차광렬 등 최대주주 그룹 보유 지분이 25.12%에서 25.13%로 변경(23,367,692주).",
+      "impact": "지배구조 변동 미미. 당사 보유 지분 희석·가치 변화 없음.",
+      "level": "low",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000524"
     },
     {
       "company": "차바이오텍",
-      "text": "차바이오텍이 514억 규모 바이오 스타트업 육성 국책사업에 선정됐다.",
-      "impact": "외부 공공자금 유입으로 자체 자금조달 부담 일부 완화. CGT/CDMO 생태계 확장과의 연계 여부가 사업가치에 영향.",
-      "level": "mid",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KRlhKUTBieUdkS0ZPQWczWlgzaU5TNzNnUWw5NXBacHNjeTU2RU9Ic0FUM0paNWs5aVplQlJSUy03MjlPdHZiaG5lWF84SkU?oc=5"
+      "text": "차바이오텍이 美 CIC와 글로벌 바이오 오픈이노베이션 협력을 추진하기로 논의.",
+      "impact": "해외 네트워크 확장 가능성이나 구체적 계약·재무 효과는 미확정 단계.",
+      "level": "low",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xU3NvZDM0NEtkeGNNM0dIbW1fR3J6aDIzb18xUFFxZ2JUc3hIQkpsUmlnSk9wbkRaaE1adWdVczJhNG53MkwxZTY1UWttZkxsZmtzeFNLQUNDTUh3LTU2Nmo4U21Kam0wOGc?oc=5"
     }
   ],
   "companies": [
@@ -23,23 +23,23 @@
       "id": "085660",
       "name": "차바이오텍",
       "ticker": "085660",
-      "g": "B",
-      "event": "국책사업 선정·우선주 소각 병행",
+      "g": "C",
+      "event": "최대주주 지분 소폭 증가 확인",
       "tags": [
-        "-4.37%",
+        "-3.65%",
         "당사 투자"
       ],
-      "priceText": "₩8,090",
-      "openText": "₩8,450",
-      "highText": "₩8,900",
-      "lowText": "₩8,070",
-      "prevCloseText": "₩8,460",
-      "changeText": "-₩370",
+      "priceText": "₩7,920",
+      "openText": "₩8,210",
+      "highText": "₩8,280",
+      "lowText": "₩7,910",
+      "prevCloseText": "₩8,220",
+      "changeText": "-₩300",
       "thesis": "당사 투자 지분 보유. CGT(세포·유전자치료제)/CDMO(위탁개발생산) 사업 진행 및 자금조달 이슈 중점",
       "kpis": [
         [
           "종가",
-          "₩8,090",
+          "₩7,920",
           null
         ],
         [
@@ -49,32 +49,32 @@
         ],
         [
           "취득가대비",
-          "-36.82%",
+          "-38.15%",
           null
         ],
         [
           "전일대비",
-          "-4.37%",
+          "-3.65%",
           null
         ],
         [
           "전주대비",
-          "-2.53%",
+          "-4.58%",
           null
         ],
         [
           "거래량(20일比)",
-          "39.38만 · 1.32x",
+          "26.37만 · 0.89x",
           null
         ],
         [
           "시가총액",
-          "7,354억",
+          "7,363억",
           null
         ],
         [
           "52주 고점대비",
-          "-66.22%",
+          "-66.93%",
           null
         ]
       ],
@@ -89,27 +89,15 @@
         }
       ],
       "events": [
-        "514억 규모 국책사업 선정은 외부 자금 유입이자 CDMO/CGT 생태계 확장 기반으로, 직접적 자금조달 부담 경감 효과",
-        "상환전환우선주 소각은 자본구조 단순화 신호이나, 추가 CB·증자 계획 여부와 맞물려 지분가치 희석 리스크를 별도 점검 필요"
+        "지분 변동폭(0.01%p)이 미미해 지배구조 변화로 보기 어려움",
+        "美 CIC 협력 논의는 오픈이노베이션 방향성 확인 수준으로, 사업가치 변화는 미확정"
       ],
       "watch": [
-        "상환전환우선주 소각 후 추가 자금조달 계획 여부",
-        "514억 국책사업의 CGT/CDMO 연계 여부",
-        "CGB 오픈이노베이션의 외부 파트너 계약 전환 여부"
+        "CIC 협력 MOU·계약 여부 추후 확인",
+        "CGT/CDMO 임상·수주 진척 공시",
+        "CB·유상증자 등 자금조달 공시 여부"
       ],
       "spark": [
-        {
-          "date": "8/31",
-          "close": 8070.0
-        },
-        {
-          "date": "9/1",
-          "close": 8360.0
-        },
-        {
-          "date": "9/2",
-          "close": 8000.0
-        },
         {
           "date": "9/3",
           "close": 7920.0
@@ -349,53 +337,51 @@
         {
           "date": "12/1",
           "close": 8090.0
+        },
+        {
+          "date": "12/2",
+          "close": 7910.0
+        },
+        {
+          "date": "12/3",
+          "close": 8220.0
+        },
+        {
+          "date": "12/4",
+          "close": 7920.0
         }
       ],
       "avgCost": 12805,
       "currency": "KRW",
-      "exchangeLine": "KRX · 12/1 종가",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125900597",
+      "exchangeLine": "KRX · 12/4 종가",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000524",
       "sources": [
         {
-          "title": "주식소각결정              (상환전환우선주)",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125900597",
+          "title": "주식등의대량보유상황보고서(일반)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000524",
           "source": "DART",
-          "date": "20261125"
+          "date": "20261204"
         },
         {
-          "title": "차바이오텍 CGB 첫 오픈이노베이션…미국 랩센트럴 “한국 바이오, 이제 연결할 때”",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1STjBPUDdSLTlkMjIxUjRrNkNzcklZa0JjcDB5emJXaXdpV3lRVmZBNXUtbjB6SWtyaHJuZTVWa2REOTdoWndPejFYZGlYYkxJZ3pDOWpyekpKemxacTlnWjJqdGsxUQ?oc=5",
-          "source": "약업닷컴",
-          "date": "12/02"
+          "title": "차바이오텍, 美 CIC와 글로벌 바이오 혁신 생태계 구축 추진",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xU3NvZDM0NEtkeGNNM0dIbW1fR3J6aDIzb18xUFFxZ2JUc3hIQkpsUmlnSk9wbkRaaE1adWdVczJhNG53MkwxZTY1UWttZkxsZmtzeFNLQUNDTUh3LTU2Nmo4U21Kam0wOGc?oc=5",
+          "source": "월요신문",
+          "date": "12/04"
         },
         {
-          "title": "차원태 차바이오텍 대표 “판교 CGB ‘벤처카페’…“글로벌 혁신 생태계 연결”",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YSTVnbTJBd3lweGZfTHBXWE1lekxLYUtzTV9Od3JkM3JDcGRJY3g4YWNzVjZJV09kOWFySDdtSmFjQTVMalZ4R241X3hlOHJoVUlkajlHYlE1WGpObVMxSUxvbnh2bDBVeVduMNIBcEFVX3lxTE1LSllSd2dxUFlRUU0wSzl3b3cxTUdJMXlxWFZfOGhpcHJPNW9KOHRBS3JROEhuSU1QQzFPZnctelphdkFURnB3OVNnNWJmdXJlVnJIcTN6ZFJ4MDhzRDdKNTJ3R2dDNV8yME5rb0VJUGo?oc=5",
-          "source": "더바이오",
-          "date": "12/02"
+          "title": "차광렬 등, 차바이오텍 지분 25.13% 보유로 변경",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKOWtubVUtTDc5WS1HU1Y3anlBUFRDQjQ2MlotRDU5cU03YmRnRW5OZ05UcWJhRUlESW8wV3plbVJMLXVQUzdCVWZxeUVnVG1lNDNmbGR0LVB1LUJKTHVmQ3BDZWQwNFdIWTh1SkY4V3ZTOTQ?oc=5",
+          "source": "데이터투자",
+          "date": "12/04"
         },
         {
-          "title": "차바이오텍, 바이오 스타트업 50곳 육성….514억 규모 국책사업 선정",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KRlhKUTBieUdkS0ZPQWczWlgzaU5TNzNnUWw5NXBacHNjeTU2RU9Ic0FUM0paNWs5aVplQlJSUy03MjlPdHZiaG5lWF84SkU?oc=5",
-          "source": "와우테일",
-          "date": "12/02"
+          "title": "차바이오텍, 차광렬 등 보유비율 25.12%에서 25.13%로…보유주식은 23,367,692주",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yNjR5WWQ5LTR6Q3FRdXlkRjVXSk90R18xdjREMU9JS3F1SjJ5dnVJN0hYb1ExRldGOFFZTkYzMWE2ZlhhYUVKOFRKN25JM2R3bU1XM1dyLWRycV9QeWp2VDdlRzJzMkVMVk5SYg?oc=5",
+          "source": "파이낸스투데이",
+          "date": "12/04"
         }
       ],
       "archive30d": [
-        {
-          "summary": "차바이오텍 주식 대량보유상황 보고서 제출(일반)",
-          "impact": "지분구조 변동 가능성 존재. 당사 보유 지분 희석 또는 경영권 영향 여부 확인 필요",
-          "level": "mid",
-          "date": "10/29",
-          "collected_at": "2026-11-03"
-        },
-        {
-          "summary": "마티카 고객사, 전임상 실험에서 종양 완전소실률 80% 달성",
-          "impact": "CDMO 고객사 임상 성과로 마티카 사업가치 지지. 당사 보유 지분가치에 긍정적 요인",
-          "level": "mid",
-          "date": "11/02",
-          "collected_at": "2026-11-03"
-        },
         {
           "summary": "차바이오텍 주식 대량보유상황 보고서(일반) 공시 접수",
           "impact": "지분구조 변동 가능성으로 당사 보유 지분가치 및 경영권 안정성에 직접 영향 가능",
@@ -528,6 +514,20 @@
           "level": "mid",
           "date": "12/02",
           "collected_at": "2026-12-03"
+        },
+        {
+          "summary": "차광렬 등 최대주주 그룹 보유 지분이 25.12%에서 25.13%로 변경(23,367,692주).",
+          "impact": "지배구조 변동 미미. 당사 보유 지분 희석·가치 변화 없음.",
+          "level": "low",
+          "date": "12/04",
+          "collected_at": "2026-12-04"
+        },
+        {
+          "summary": "차바이오텍이 美 CIC와 글로벌 바이오 오픈이노베이션 협력을 추진하기로 논의.",
+          "impact": "해외 네트워크 확장 가능성이나 구체적 계약·재무 효과는 미확정 단계.",
+          "level": "low",
+          "date": "12/04",
+          "collected_at": "2026-12-04"
         }
       ]
     },
@@ -538,20 +538,20 @@
       "g": "C",
       "event": "주요 변동 없음",
       "tags": [
-        "+0.54%",
+        "-7.73%",
         "당사 투자"
       ],
-      "priceText": "₩5,610",
-      "openText": "₩5,740",
-      "highText": "₩5,740",
-      "lowText": "₩5,460",
-      "prevCloseText": "₩5,580",
-      "changeText": "+₩30",
+      "priceText": "₩5,130",
+      "openText": "₩5,560",
+      "highText": "₩5,560",
+      "lowText": "₩5,120",
+      "prevCloseText": "₩5,560",
+      "changeText": "-₩430",
       "thesis": "당사 투자 지분 보유. 외부사업 확장 상황 중점",
       "kpis": [
         [
           "종가",
-          "₩5,610",
+          "₩5,130",
           null
         ],
         [
@@ -566,27 +566,27 @@
         ],
         [
           "전일대비",
-          "+0.54%",
+          "-7.73%",
           null
         ],
         [
           "전주대비",
-          "+4.47%",
+          "-4.47%",
           null
         ],
         [
           "거래량(20일比)",
-          "6.02천 · 0.98x",
+          "6.90천 · 1.20x",
           null
         ],
         [
           "시가총액",
-          "1,006억",
+          "933억",
           null
         ],
         [
           "52주 고점대비",
-          "-62.55%",
+          "-64.45%",
           null
         ]
       ],
@@ -605,22 +605,10 @@
       ],
       "watch": [
         "분기 매출·영업손익 추이 확인",
-        "헬스케어 신규 고객사·파트너십 공시 여부",
-        "사업모델 전환 관련 추가 공시 여부"
+        "신규 고객사·파트너십 공시 여부",
+        "자금조달(CB·유증) 동향 확인"
       ],
       "spark": [
-        {
-          "date": "8/31",
-          "close": 5200.0
-        },
-        {
-          "date": "9/1",
-          "close": 5020.0
-        },
-        {
-          "date": "9/2",
-          "close": 4780.0
-        },
         {
           "date": "9/3",
           "close": 4705.0
@@ -860,11 +848,23 @@
         {
           "date": "12/1",
           "close": 5610.0
+        },
+        {
+          "date": "12/2",
+          "close": 5530.0
+        },
+        {
+          "date": "12/3",
+          "close": 5560.0
+        },
+        {
+          "date": "12/4",
+          "close": 5130.0
         }
       ],
       "avgCost": null,
       "currency": "KRW",
-      "exchangeLine": "KRX · 12/1 종가",
+      "exchangeLine": "KRX · 12/4 종가",
       "sourceUrl": null,
       "sources": [],
       "archive30d": [
@@ -931,23 +931,23 @@
       "name": "루멘",
       "ticker": "(미국)",
       "g": "C",
-      "event": "주요 변동 없음",
+      "event": "자동차 번들 확장 성장 가능성 검토",
       "tags": [
-        "+0.56%",
+        "-0.75%",
         "벤치마크"
       ],
-      "priceText": "$41.57",
-      "openText": "$41.75",
-      "highText": "$42.24",
-      "lowText": "$41.13",
-      "prevCloseText": "$41.34",
-      "changeText": "+$0.23",
+      "priceText": "$40.79",
+      "openText": "$40.27",
+      "highText": "$41.07",
+      "lowText": "$38.82",
+      "prevCloseText": "$41.10",
+      "changeText": "-$0.31",
       "thesis": "디지털 손보 벤치마크. IFP 성장률, Loss Ratio, EBITDA 흑자전환 시점 중점",
       "kpis": [
         [
           "종가",
-          "$41.57",
-          "₩55,114"
+          "$40.79",
+          "₩53,929"
         ],
         [
           "취득가",
@@ -961,27 +961,27 @@
         ],
         [
           "전일대비",
-          "+0.56%",
+          "-0.75%",
           null
         ],
         [
           "전주대비",
-          "+5.83%",
+          "+3.84%",
           null
         ],
         [
           "거래량(20일比)",
-          "144.31만 · 0.85x",
+          "107.45만 · 0.64x",
           null
         ],
         [
           "시가총액",
-          "$3.24B",
-          "4.29조"
+          "$3.18B",
+          "4.20조"
         ],
         [
           "52주 고점대비",
-          "-58.39%",
+          "-59.17%",
           null
         ]
       ],
@@ -996,22 +996,15 @@
         }
       ],
       "events": [
-        "공시·기사 기준 특이사항 없음"
+        "자동차보험 번들링 전략이 IFP 성장 경로로 제시됐으나 재무 수치 확인은 미확정",
+        "투자 판단 전 IFP 실질 성장률·Loss Ratio 개선 여부를 공식 실적으로 검증 필요"
       ],
       "watch": [
-        "IFP 성장률 및 Loss Ratio 분기 발표 일정",
-        "EBITDA 흑자전환 시점 관련 가이던스 변화",
-        "밸류에이션 급변 유발 이벤트 발생 여부"
+        "분기 IFP 성장률 공식 발표 확인",
+        "Loss Ratio·EBITDA 개선 추이 확인",
+        "번들링 전략 실적 반영 시점 확인"
       ],
       "spark": [
-        {
-          "date": "9/2",
-          "close": 53.14
-        },
-        {
-          "date": "9/3",
-          "close": 55.08
-        },
         {
           "date": "9/4",
           "close": 53.41
@@ -1255,36 +1248,26 @@
         {
           "date": "12/1",
           "close": 41.57
+        },
+        {
+          "date": "12/2",
+          "close": 41.1
+        },
+        {
+          "date": "12/3",
+          "close": 40.79
         }
       ],
       "avgCost": null,
       "currency": "USD",
-      "exchangeLine": "NYSE · 12/1 종가 (ET)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nS3oycHBWR2JjTm9VcmlOYzRkVTJMS3JrOWR0aFZyeFhVVkI1TXU5VDB4NmFtX3UtUk5Cc3YyUVhRVHIyMXZYMjRFMGMtTmZjVUhFbGJPYXBGMk1ucVNiVGFDVi1yRmRmSUZnWUh3?oc=5",
+      "exchangeLine": "NYSE · 12/3 종가 (ET)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTE5tRnA3WG1Wd1h6YzNRN0RZbk5UdG1IZ2d6V3JRNnpUaHEwRWR4Z0UwSU9ySDkzcE9FVldLak9MaXNtaUJQSHlwaURaRXJnUk9RMnM1cFRWVGp3RFVWMXhxckxoTFBWdlpxRTF1SEM0ODgyM3dOU1B3X1RIQXZ4NmRvMDNNN25UN2VGYzVTQmJvVF9kdV94bmMwc2hBQnVZSzJTRVBSeXVLSjhJcDlhcnI5eWxaT0toRHhCUw?oc=5",
       "sources": [
         {
-          "title": "루멘 Dec 2026 45.000 call (루멘261204C00045000) interactive stock chart",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nS3oycHBWR2JjTm9VcmlOYzRkVTJMS3JrOWR0aFZyeFhVVkI1TXU5VDB4NmFtX3UtUk5Cc3YyUVhRVHIyMXZYMjRFMGMtTmZjVUhFbGJPYXBGMk1ucVNiVGFDVi1yRmRmSUZnWUh3?oc=5",
-          "source": "Yahoo Finance UK",
-          "date": "12/02"
-        },
-        {
-          "title": "루멘 Sep 2027 20.000 put (루멘270917P00020000) Stock Historical Prices & Data - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10OXM4WU0wV2NyOC1UdGxWUGNObHlIcm9EWXBuajh6a25ZYzhzNGMxcGFJcWdOVWN3ZHJld0d0ZU9JbW44di1MUHFVT3VWZ1UyQzVkUWtvUFFUbHRaMFk0TE8waURPck9KZHB2dXZNR3A?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "date": "12/02"
-        },
-        {
-          "title": "루멘 Dec 2026 41.000 put (루멘261231P00041000) Interactive Stock Chart - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2Q2VuaXJGZXYydl8xRFd2QUVxbW00YWRrRFJsdVB3ZkhKa3dSV0xMQzUwZ2hVekVjU0h3RFRNLWtCSEw4R2JfdjRwVGZYbTcxWFpoMVRLZ19JWnp6cTJTX0xGZ3o4bkU4XzFtWmZB?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "date": "12/02"
-        },
-        {
-          "title": "루멘 Dec 2026 33.000 put (루멘261211P00033000) interactive stock chart",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OQmkxdWNvQzd5OUJZWlgyVndxNWdnY3dYYXJvMVZrd3dJNy1nYURUdHdPdnpUaHlnUHA0bDVMcGF1cGFqWnRPYVV1aWJ4Y1JWd3FRZzhMWDU2STV0ckx2elJhLTgxODBWTDdxa2ZR?oc=5",
-          "source": "Yahoo Finance UK",
-          "date": "12/02"
+          "title": "Can 루멘's Auto Expansion Drive Growth Through More Bundling?",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTE5tRnA3WG1Wd1h6YzNRN0RZbk5UdG1IZ2d6V3JRNnpUaHEwRWR4Z0UwSU9ySDkzcE9FVldLak9MaXNtaUJQSHlwaURaRXJnUk9RMnM1cFRWVGp3RFVWMXhxckxoTFBWdlpxRTF1SEM0ODgyM3dOU1B3X1RIQXZ4NmRvMDNNN25UN2VGYzVTQmJvVF9kdV94bmMwc2hBQnVZSzJTRVBSeXVLSjhJcDlhcnI5eWxaT0toRHhCUw?oc=5",
+          "source": "TradingView",
+          "date": "12/03"
         }
       ],
       "archive30d": [
@@ -1423,21 +1406,21 @@
       "g": "C",
       "event": "주요 변동 없음",
       "tags": [
-        "+0.83%",
+        "+0.00%",
         "자회사"
       ],
       "priceText": "Rp610",
-      "openText": "Rp600",
+      "openText": "Rp610",
       "highText": "Rp620",
-      "lowText": "Rp600",
-      "prevCloseText": "Rp605",
-      "changeText": "+Rp5",
+      "lowText": "Rp580",
+      "prevCloseText": "Rp610",
+      "changeText": "+Rp0",
       "thesis": "당사 자회사(지분 61.5%, 2025.12 연결 편입). GWP 성장, 손해율/CR, OJK 규제 및 자본 적정성 중점",
       "kpis": [
         [
           "종가",
           "Rp610",
-          "₩44.2"
+          "₩43.8"
         ],
         [
           "취득가",
@@ -1451,7 +1434,7 @@
         ],
         [
           "전일대비",
-          "+0.83%",
+          "+0.00%",
           null
         ],
         [
@@ -1461,13 +1444,13 @@
         ],
         [
           "거래량(20일比)",
-          "1.95만 · 1.60x",
+          "4.30천 · 0.41x",
           null
         ],
         [
           "시가총액",
           "Rp1.8조",
-          "1,326억"
+          "1,315억"
         ],
         [
           "52주 고점대비",
@@ -1489,19 +1472,11 @@
         "공시·기사 기준 특이사항 없음"
       ],
       "watch": [
-        "OJK 규제 변화 및 PIKK 개정 동향",
-        "분기 RBC 비율 변동 여부",
-        "추가 지분 변동 또는 연결 편입 후 첫 실적 확인"
+        "OJK 규제 변경 공시 여부 확인",
+        "분기 RBC 비율 변동 확인",
+        "PIKK 개정 관련 대응 현황 확인"
       ],
       "spark": [
-        {
-          "date": "9/7",
-          "close": 645.0
-        },
-        {
-          "date": "9/8",
-          "close": 640.0
-        },
         {
           "date": "9/9",
           "close": 635.0
@@ -1745,11 +1720,19 @@
         {
           "date": "12/2",
           "close": 610.0
+        },
+        {
+          "date": "12/3",
+          "close": 610.0
+        },
+        {
+          "date": "12/4",
+          "close": 610.0
         }
       ],
       "avgCost": 653.8,
       "currency": "IDR",
-      "exchangeLine": "IDX · 12/2 종가 (WIB)",
+      "exchangeLine": "IDX · 12/4 종가 (WIB)",
       "sourceUrl": null,
       "sources": [],
       "archive30d": []
@@ -3638,6 +3621,6 @@
         "comment": "FY24 당사 당기순이익 3,823억 (4개사 중 4위), 보험손익 3,982억"
       }
     },
-    "updated": "2026-12-03 01:50"
+    "updated": "2026-12-04 19:42"
   }
 }
