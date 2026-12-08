@@ -1,21 +1,21 @@
 {
-  "asOf": "2026-12-07",
-  "updated": "2026-12-07 16:52",
-  "fx": "환율 2026-12-07 · 시장환율   1 USD = ₩1,312.99   |   1 USD = 18,404.00 IDR   |   1 IDR = ₩0.07134",
+  "asOf": "2026-12-08",
+  "updated": "2026-12-08 16:52",
+  "fx": "환율 2026-12-08 · 시장환율   1 USD = ₩1,321.13   |   1 USD = 18,375.00 IDR   |   1 IDR = ₩0.07190",
   "attentionItems": [
     {
       "company": "차바이오텍",
-      "text": "차바이오텍 주식 대량보유상황 보고서 제출(일반 보고).",
-      "impact": "지분구조 변동 발생. 당사 보유 지분의 희석 또는 경영권 영향 가능성 검토 필요.",
-      "level": "high",
+      "text": "5% 이상 주주의 주식 대량보유 상황 변동 공시 제출",
+      "impact": "지분구조 변동 가능성 확인 필요. 경영권 안정성 및 당사 지분 희석·가치 영향 점검 요",
+      "level": "mid",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000524"
     },
     {
-      "company": "차바이오텍",
-      "text": "국비 등 514억 규모 케이바이오센터 사업으로 바이오기업 1기 13개사 모집 개시.",
-      "impact": "CGT/CDMO 미래 고객 파이프라인 형성 가능성이나 단기 사업가치 기여는 제한적.",
+      "company": "차AI헬스케어",
+      "text": "발행주식의 53%에 해당하는 보호예수 물량 해제 예정 안내공시",
+      "impact": "대규모 유통 물량 증가로 당사 보유 지분가치에 단기 하방 압력 발생 가능",
       "level": "mid",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBISi1MazRnUjYtSWM3RGt0OFlxVllMdGV3NFZoTzdwRG40YzE3dThMbmc0R25wcEZSNERTdnQ1Y1c1aVRFeUhnTXA1LVNUbDhQbHdKM1oxS1lvOUpvV3NCM1VfVWoyS1RrSDljSXdKam96dw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xSGRrOWxPeThJNlF5aGt5OUFLODhEU0lyWTNnSDlhXy11YnNaR0dBR1oyb3M3Sk9CRTBwOHpJYmU4ZHA5bF9pQQ?oc=5"
     }
   ],
   "companies": [
@@ -24,22 +24,22 @@
       "name": "차바이오텍",
       "ticker": "085660",
       "g": "B",
-      "event": "대량보유 보고 & 사업화 지원 본격화",
+      "event": "대량보유 보고 외 특이사항 없음",
       "tags": [
-        "-1.01%",
+        "+3.57%",
         "당사 투자"
       ],
-      "priceText": "₩7,840",
-      "openText": "₩7,930",
-      "highText": "₩8,120",
-      "lowText": "₩7,770",
-      "prevCloseText": "₩7,920",
-      "changeText": "-₩80",
+      "priceText": "₩8,120",
+      "openText": "₩7,810",
+      "highText": "₩8,150",
+      "lowText": "₩7,580",
+      "prevCloseText": "₩7,840",
+      "changeText": "+₩280",
       "thesis": "당사 투자 지분 보유. CGT(세포·유전자치료제)/CDMO(위탁개발생산) 사업 진행 및 자금조달 이슈 중점",
       "kpis": [
         [
           "종가",
-          "₩7,840",
+          "₩8,120",
           null
         ],
         [
@@ -49,32 +49,32 @@
         ],
         [
           "취득가대비",
-          "-38.77%",
+          "-36.59%",
           null
         ],
         [
           "전일대비",
-          "-1.01%",
+          "+3.57%",
           null
         ],
         [
           "전주대비",
-          "-1.01%",
+          "+2.53%",
           null
         ],
         [
           "거래량(20일比)",
-          "17.27만 · 0.61x",
+          "21.30만 · 0.77x",
           null
         ],
         [
           "시가총액",
-          "7,289억",
+          "7,549억",
           null
         ],
         [
           "52주 고점대비",
-          "-67.27%",
+          "-66.10%",
           null
         ]
       ],
@@ -89,19 +89,15 @@
         }
       ],
       "events": [
-        "대량보유 보고 발생은 지분구조 변동 가능성을 시사하며 당사 보유 지분 희석·경영권 영향 여부 확인 필요",
-        "케이바이오센터 사업은 CDMO·CGT 미래 고객 파이프라인 확보 수단이나 직접 매출 기여 시점은 불확실"
+        "5% 이상 주주 지분 변동 공시는 지분구조 변화 가능성을 시사하며 경영권 안정성 측면 모니터링 필요",
+        "K-Bio 센터 모집 등 오픈이노베이션 활동은 사업가치에 직접 영향 없는 홍보성 행사 수준"
       ],
       "watch": [
-        "대량보유 보고자의 지분 목적 및 규모 확인",
-        "케이바이오센터 입주 기업과 CGT/CDMO 연계 가능성",
-        "유상증자·CB 등 추가 자금조달 계획 여부"
+        "대량보유 보고자의 보유 목적(경영참여/단순투자) 확인",
+        "CGT/CDMO 신규 계약 또는 임상 진척 공시 여부",
+        "유상증자·CB 등 추가 자금조달 공시 여부"
       ],
       "spark": [
-        {
-          "date": "9/4",
-          "close": 8090.0
-        },
         {
           "date": "9/7",
           "close": 8090.0
@@ -349,11 +345,15 @@
         {
           "date": "12/7",
           "close": 7840.0
+        },
+        {
+          "date": "12/8",
+          "close": 8120.0
         }
       ],
       "avgCost": 12805,
       "currency": "KRW",
-      "exchangeLine": "KRX · 12/7 종가",
+      "exchangeLine": "KRX · 12/8 종가",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000524",
       "sources": [
         {
@@ -363,21 +363,21 @@
           "date": "20261204"
         },
         {
-          "title": "차바이오텍, 판교에 바이오 창업 거점 구축…연구부터 글로벌 진출까지 지원",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsSENZaGZJSDVZdGxhNDR0SnQydUp4cGdpYXFHRFhKWXF6TkZxUld2OV9FLTRsY041UG9oY01QX25wYWdZbmpHV3paXzRIVk1ZZDc0UGRDRHZ2QzAtdHlkVGN2VkhmTVdIakwzV25vYw?oc=5",
-          "source": "이코노미사이언스",
-          "date": "12/07"
+          "title": "[제약+] 차바이오텍, K-Bio 오픈이노베이션 센터 참여기업 모집 外 : 네이버 블로그",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS211MGRhTWxrMnpjRDJaNzVXajg5X3BzMWxUX2xvVWRyd0tFcmlmckF5Q2oyR01YdElqX2d4MTRzc0VpR081dGF6eGp4NTNVWHNJVVllZ0FCWGQ0WlRJcWxyWHVBRjRVVnNEa2dTeUU0a25wUTQ1YVlTYlFXMmtIcThqUWV1bnJXV2pLYVlUbw?oc=5",
+          "source": "Naver Blog",
+          "date": "12/08"
         },
         {
-          "title": "차바이오텍, '케이바이오 센터' 13곳 모집…국비 360억으로 미래 고객 선점",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OOVdHNEdFMnRfaFctMkxMVm1lWnlrT05CX2gyU1A2aVZ5MUFxeDU0SFB0aFFQbGJRV1FXYUd4VVBQWVY1aVFLRXE3cWdTSWZGbzBOaTZn?oc=5",
-          "source": "바이오북미디어",
-          "date": "12/07"
+          "title": "차바이오텍 주가 하락 중",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZdEM1U2o4VFp5NGZpUWdDcmY0NkszX1YzTFRIS3pyT2dYbWpEelJaVkJHSmRmdUFoMVJLNUozWmJLODlYeEIyWFhoM2Z2R1FTcEdDekNMd1prUGkyTEc4VTMyaXlKTl9hUzFZUDY5UTl1QjVu?oc=5",
+          "source": "아시아뉴스통신",
+          "date": "12/08"
         },
         {
-          "title": "차바이오텍, 판교 바이오기업 13곳 모집 … 기업당 2억7000만원 안팎 지원",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnIxU0NQRldsX1pXRWJsbjNDdURpalpfQnhleGRBZE5CeDd5dmp4S2tPc2FDNTVnRXNTcUozcmZwR0lxbkVhNzlrdEw3M2FvTzVuYXZ4T2piRUptZjIzaDZ5VU5lNE0xMUp3MWJYNHNqTW11dzNhWlBQWFNYSFJQddIBgAFBVV95cUxQZnIxU0NQRldsX1pXRWJsbjNDdURpalpfQnhleGRBZE5CeDd5dmp4S2tPc2FDNTVnRXNTcUozcmZwR0lxbkVhNzlrdEw3M2FvTzVuYXZ4T2piRUptZjIzaDZ5VU5lNE0xMUp3MWJYNHNqTW11dzNhWlBQWFNYSFJQdQ?oc=5",
-          "source": "뉴데일리 경제",
+          "title": "차바이오텍, K-Bio 오픈이노베이션 센터 참여기업 모집",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NWl9pMFJZZEVVQjVCbDF4RXIyeDF2NEwwV3laTFMxTHdlZnRwSUtfQmR6UE11bFhlUjMtVE9qdWtKZVE5UEVPY0FhVFEyZERxdXdUMnVNOW9Wcjd5Rlp0QnZvNlZ3QVZXN1BWODRwbV_SAXRBVV95cUxPNTJxWXRZSzJjNnpONVc5cHgxTllhMlRVNk1JM19kUlduejY2Vzc2clludEtnY2pwSnYyRTUweTM4blhQaVQ2XzJKbVNLeHdkbzUyUGdiWlktSm5fQUFFU0tmdmFJY3hqS3F1SFAxTU90M0d6aA?oc=5",
+          "source": "주간한국",
           "date": "12/07"
         }
       ],
@@ -521,6 +521,13 @@
           "level": "mid",
           "date": "12/07",
           "collected_at": "2026-12-07"
+        },
+        {
+          "summary": "5% 이상 주주의 주식 대량보유 상황 변동 공시 제출",
+          "impact": "지분구조 변동 가능성 확인 필요. 경영권 안정성 및 당사 지분 희석·가치 영향 점검 요",
+          "level": "mid",
+          "date": "12/04",
+          "collected_at": "2026-12-08"
         }
       ]
     },
@@ -529,17 +536,17 @@
       "name": "차AI헬스케어",
       "ticker": "025620",
       "g": "B",
-      "event": "보호예수 해제로 오버행 리스크 부각",
+      "event": "보호예수 해제 물량 출회 리스크",
       "tags": [
-        "-1.36%",
+        "+0.00%",
         "당사 투자"
       ],
       "priceText": "₩5,060",
-      "openText": "₩5,130",
-      "highText": "₩5,290",
-      "lowText": "₩5,030",
-      "prevCloseText": "₩5,130",
-      "changeText": "-₩70",
+      "openText": "₩4,800",
+      "highText": "₩5,120",
+      "lowText": "₩4,800",
+      "prevCloseText": "₩5,060",
+      "changeText": "+₩0",
       "thesis": "당사 투자 지분 보유. 외부사업 확장 상황 중점",
       "kpis": [
         [
@@ -559,7 +566,7 @@
         ],
         [
           "전일대비",
-          "-1.36%",
+          "+0.00%",
           null
         ],
         [
@@ -569,7 +576,7 @@
         ],
         [
           "거래량(20일比)",
-          "7.14천 · 1.22x",
+          "6.11천 · 1.02x",
           null
         ],
         [
@@ -594,19 +601,15 @@
         }
       ],
       "events": [
-        "발행주식 53% 보호예수 해제는 단기 매물 출회 압력으로 당사 보유 지분 평가액에 부정적 영향 가능",
-        "사업 모델 전환 성과가 가시화되기 전 수급 부담이 겹치는 국면으로 모니터링 강도 상향 필요"
+        "발행주식의 53% 보호예수 해제는 대규모 매도 압력으로 이어질 수 있어 당사 지분가치에 단기 하방 리스크",
+        "안내공시 성격으로 사업 전환 진척과 무관하나 수급 훼손이 지분가치 평가에 부정적 영향 가능"
       ],
       "watch": [
-        "보호예수 해제 일정 및 주요 보유자 매도 동향",
-        "헬스케어 전환 관련 신규 고객·파트너십 발표 여부",
-        "최근 분기 매출·영업손익 추이"
+        "보호예수 해제 후 실제 매도 물량 및 주가 영향 추이",
+        "헬스케어 사업 고객사·파트너십 신규 발표 여부",
+        "최근 분기 매출·영업손익 추이 공시 확인"
       ],
       "spark": [
-        {
-          "date": "9/4",
-          "close": 4800.0
-        },
         {
           "date": "9/7",
           "close": 4660.0
@@ -854,24 +857,28 @@
         {
           "date": "12/7",
           "close": 5060.0
+        },
+        {
+          "date": "12/8",
+          "close": 5060.0
         }
       ],
       "avgCost": null,
       "currency": "KRW",
-      "exchangeLine": "KRX · 12/7 종가",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xSGRrOWxPeThJNlF5aGt5OUFLODhEU0lyWTNnSDlhXy11YnNaR0dBR1oyb3M3Sk9CRTBwOHpJYmU4ZHA5bF9pQQ?oc=5",
+      "exchangeLine": "KRX · 12/8 종가",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800577",
       "sources": [
+        {
+          "title": "기타안내사항(안내공시)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800577",
+          "source": "DART",
+          "date": "20261208"
+        },
         {
           "title": "차AI헬스케어 발행주식 53% 보호예수 풀린다",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xSGRrOWxPeThJNlF5aGt5OUFLODhEU0lyWTNnSDlhXy11YnNaR0dBR1oyb3M3Sk9CRTBwOHpJYmU4ZHA5bF9pQQ?oc=5",
           "source": "아이뉴스24",
           "date": "12/07"
-        },
-        {
-          "title": "제이준코스메틱 “해외매출 급성장…신",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOaHpRU01UZUdSUURzZTN3UmpSMmUzVUdyd2dMLTFpS1FFay13cnV2VjlyTkUwY3F3VkJtdWtOd3lqZ0xhb2lXRE9zYnE0SHJSMHNwNTFHQWFlZUs0ZGk5TjZGLTZpS283?oc=5",
-          "source": "이투데이",
-          "date": "12/05"
         }
       ],
       "archive30d": [
@@ -937,6 +944,13 @@
           "level": "mid",
           "date": "12/07",
           "collected_at": "2026-12-07"
+        },
+        {
+          "summary": "발행주식의 53%에 해당하는 보호예수 물량 해제 예정 안내공시",
+          "impact": "대규모 유통 물량 증가로 당사 보유 지분가치에 단기 하방 압력 발생 가능",
+          "level": "mid",
+          "date": "12/07",
+          "collected_at": "2026-12-08"
         }
       ]
     },
@@ -947,21 +961,21 @@
       "g": "C",
       "event": "주요 변동 없음",
       "tags": [
-        "-4.12%",
+        "-3.20%",
         "벤치마크"
       ],
-      "priceText": "$39.11",
-      "openText": "$40.69",
-      "highText": "$41.27",
-      "lowText": "$38.88",
-      "prevCloseText": "$40.79",
-      "changeText": "-$1.68",
+      "priceText": "$37.86",
+      "openText": "$38.00",
+      "highText": "$38.86",
+      "lowText": "$37.59",
+      "prevCloseText": "$39.11",
+      "changeText": "-$1.25",
       "thesis": "디지털 손보 벤치마크. IFP 성장률, Loss Ratio, EBITDA 흑자전환 시점 중점",
       "kpis": [
         [
           "종가",
-          "$39.11",
-          "₩51,351"
+          "$37.86",
+          "₩50,018"
         ],
         [
           "취득가",
@@ -975,27 +989,27 @@
         ],
         [
           "전일대비",
-          "-4.12%",
+          "-3.20%",
           null
         ],
         [
           "전주대비",
-          "-0.43%",
+          "-3.20%",
           null
         ],
         [
           "거래량(20일比)",
-          "90.29만 · 0.55x",
+          "101.43만 · 0.66x",
           null
         ],
         [
           "시가총액",
-          "$3.05B",
-          "4.00조"
+          "$2.95B",
+          "3.90조"
         ],
         [
           "52주 고점대비",
-          "-60.85%",
+          "-62.10%",
           null
         ]
       ],
@@ -1013,15 +1027,11 @@
         "공시·기사 기준 특이사항 없음"
       ],
       "watch": [
-        "IFP 성장률 및 분기 실적 발표 일정",
-        "Loss Ratio 개선 여부 확인",
-        "EBITDA 흑자전환 시점 추적"
+        "IFP 성장률 및 Loss Ratio 분기 발표 일정",
+        "EBITDA 흑자전환 시점 관련 가이던스 업데이트",
+        "벤치마크 대비 디지털 손보 사업모델 차별점 변화"
       ],
       "spark": [
-        {
-          "date": "9/8",
-          "close": 50.55
-        },
         {
           "date": "9/9",
           "close": 49.22
@@ -1269,13 +1279,42 @@
         {
           "date": "12/4",
           "close": 39.11
+        },
+        {
+          "date": "12/7",
+          "close": 37.86
         }
       ],
       "avgCost": null,
       "currency": "USD",
-      "exchangeLine": "NYSE · 12/4 종가 (ET)",
-      "sourceUrl": null,
-      "sources": [],
+      "exchangeLine": "NYSE · 12/7 종가 (ET)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS13WEllR2FSNXY5d05STUdxR2xZZDlZdmw2SHdSZTRQa1dPUjJKcUQ1QTk1OVJvcXpXVEtyS0lhS3RLc2RfdGdmRS0tb0xRN3FiYjNBcDhLNU8zSHd5dDFSYWlZaUlBZHpWVHA4cTBwQnRRSUE5bEVWNGM5TWNJeXVtWlhmdXk4NXAtdGJYTzlkUHhETjJ6cUctY3EtV1FYOV9MaTN2MllyMHpHY3pwdDBpQnZEMklSNjljdGVrclRIMUlIZ1BKenFSaVJTb2VwZHczUQ?oc=5",
+      "sources": [
+        {
+          "title": "Form 4 루멘 Inc: John Sheldon Peters (Chief Insurance Officer) For: 3 December",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS13WEllR2FSNXY5d05STUdxR2xZZDlZdmw2SHdSZTRQa1dPUjJKcUQ1QTk1OVJvcXpXVEtyS0lhS3RLc2RfdGdmRS0tb0xRN3FiYjNBcDhLNU8zSHd5dDFSYWlZaUlBZHpWVHA4cTBwQnRRSUE5bEVWNGM5TWNJeXVtWlhmdXk4NXAtdGJYTzlkUHhETjJ6cUctY3EtV1FYOV9MaTN2MllyMHpHY3pwdDBpQnZEMklSNjljdGVrclRIMUlIZ1BKenFSaVJTb2VwZHczUQ?oc=5",
+          "source": "Investing.com Nigeria",
+          "date": "12/08"
+        },
+        {
+          "title": "루멘 officer Maya Prosor sells $46,023 in common stock By Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFphUlhZaHRTcGNuMk5abUppbXdfbXhpNjVhTzRhOXEzclluMjd3cjk3SHFsTGVnUmtuUnJWci1SYU54YkI5cmdHRl95bUY0ZG5MY3lnMlIydUY5SlF2d0VjZTlSbXpPTlRaRzVpQ013UUpvZlhsYV9tbnR2Yll0Q1R1LVdLektoTVVsY05ESUNFMHlvY2I3czFpQjgxejdCV1ZTODZCYTAydkZtTzhmRWVIZk1pR3VN?oc=5",
+          "source": "Investing.com Nigeria",
+          "date": "12/08"
+        },
+        {
+          "title": "루멘 Dec 2026 52.000 call (루멘261231C00052000) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DME9odDVwYlY5WG5Td0ZfZmJ6U0JTcUgxMkJaREhZeHh5RzZGMnZTU25FNm55R25KeU5rZ1A5UjU3akJISmFyMEdJal9ER3NDNUxka0h3YlgyT3NpN1VtaTByc2lLZw?oc=5",
+          "source": "Yahoo Finance Australia",
+          "date": "12/08"
+        },
+        {
+          "title": "루멘 Jan 2028 135.000 put (루멘280121P00135000) Seasonal returns chart",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yVHhQTTZRRkxwRVRSODJkRVNaUGZEd3ZORmlGRERTN2hNRU83X19pSmhTaXRVY09jcERiaGxOaXEtdEdfek9OQUZNSmJqN2NQUzM0ZzhmRnFESU5oZ2dwcXo2WkpKRWFCQjF1MGFsR2t5MnpWT1E?oc=5",
+          "source": "Yahoo Finance UK",
+          "date": "12/08"
+        }
+      ],
       "archive30d": [
         {
           "summary": "Q3 매출 전년비 73% 증가, 비용 증가로 주가는 하락",
@@ -1384,21 +1423,21 @@
       "g": "C",
       "event": "주요 변동 없음",
       "tags": [
-        "+0.00%",
+        "+0.82%",
         "자회사"
       ],
-      "priceText": "Rp610",
+      "priceText": "Rp615",
       "openText": "Rp610",
-      "highText": "Rp620",
-      "lowText": "Rp580",
+      "highText": "Rp630",
+      "lowText": "Rp610",
       "prevCloseText": "Rp610",
-      "changeText": "+Rp0",
+      "changeText": "+Rp5",
       "thesis": "당사 자회사(지분 61.5%, 2025.12 연결 편입). GWP 성장, 손해율/CR, OJK 규제 및 자본 적정성 중점",
       "kpis": [
         [
           "종가",
-          "Rp610",
-          "₩43.5"
+          "Rp615",
+          "₩44.2"
         ],
         [
           "취득가",
@@ -1407,32 +1446,32 @@
         ],
         [
           "취득가대비",
-          "-6.70%",
+          "-5.93%",
           null
         ],
         [
           "전일대비",
-          "+0.00%",
+          "+0.82%",
           null
         ],
         [
           "전주대비",
-          "+1.67%",
+          "+0.82%",
           null
         ],
         [
           "거래량(20일比)",
-          "4.30천 · 0.41x",
+          "900 · 0.09x",
           null
         ],
         [
           "시가총액",
           "Rp1.8조",
-          "1,316억"
+          "1,327억"
         ],
         [
           "52주 고점대비",
-          "-31.23%",
+          "-30.66%",
           null
         ]
       ],
@@ -1452,13 +1491,9 @@
       "watch": [
         "OJK 규제 변경 사항 모니터링",
         "RBC 비율 최신 수치 확인",
-        "PIKK 개정 관련 대응 현황"
+        "PIKK 개정 관련 추가 가이드라인 발표 여부"
       ],
       "spark": [
-        {
-          "date": "9/9",
-          "close": 635.0
-        },
         {
           "date": "9/10",
           "close": 645.0
@@ -1706,11 +1741,15 @@
         {
           "date": "12/4",
           "close": 610.0
+        },
+        {
+          "date": "12/7",
+          "close": 615.0
         }
       ],
       "avgCost": 653.8,
       "currency": "IDR",
-      "exchangeLine": "IDX · 12/4 종가 (WIB)",
+      "exchangeLine": "IDX · 12/7 종가 (WIB)",
       "sourceUrl": null,
       "sources": [],
       "archive30d": []
@@ -3599,6 +3638,6 @@
         "comment": "FY24 당사 당기순이익 3,823억 (4개사 중 4위), 보험손익 3,982억"
       }
     },
-    "updated": "2026-12-07 16:52"
+    "updated": "2026-12-08 16:56"
   }
 }
