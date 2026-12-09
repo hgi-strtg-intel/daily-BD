@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-08 16:52",
+  "updated": "2026-12-09 16:52",
   "items": [
     {
-      "title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
-      "url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+      "title": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition",
+      "url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+      "source": "SiliconANGLE",
+      "date": "12/09",
+      "insight": "삼성, 역대 최대 규모 145억 달러 냉각 기술 기업 인수",
+      "takeaway": "삼성, 역대 최대 규모 145억 달러 냉각 기술 기업 인수",
+      "bullets": [
+        "삼성전자, Modexus Solutions 145억 달러에 인수 합의",
+        "삼성 역사상 최대 규모 M&A 거래",
+        "냉각 기술 분야 전략적 역량 확보 목적"
+      ]
+    },
+    {
+      "title": "Overland AI raises $360M to develop autonomous military vehicles",
+      "url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/",
+      "source": "SiliconANGLE",
+      "date": "12/09",
+      "insight": "군용 자율주행 스타트업, Benchmark 주도 3.6억 달러 대형 투자 유치",
+      "takeaway": "군용 자율주행 스타트업, Benchmark 주도 3.6억 달러 대형 투자 유치",
+      "bullets": [
+        "Overland AI, 미군용 자율주행차 개발 스타트업",
+        "총 3억 6천만 달러 펀딩 유치",
+        "이 중 3억 달러는 Benchmark 주도 에쿼티 라운드"
+      ]
+    },
+    {
+      "title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+      "url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
       "source": "SiliconANGLE",
       "date": "12/08",
-      "insight": "AMD, 로봇 테스트 스타트업 인수로 피지컬 AI 행보 가속",
-      "takeaway": "AMD, 로봇 테스트 스타트업 인수로 피지컬 AI 행보 가속",
+      "insight": "AI 에이전트 최소권한 보안 스타트업 Formal, 3500만 달러 조달",
+      "takeaway": "AI 에이전트 최소권한 보안 스타트업 Formal, 3500만 달러 조달",
       "bullets": [
-        "AMD가 폴란드 스타트업 Robotec.ai 인수 발표",
-        "인수 금액은 비공개",
-        "피지컬 AI 분야 역량 강화 목적"
+        "네트워크 계층에서 AI 에이전트 데이터 접근 보안 제공",
+        "기업 데이터 보호 플랫폼 운영",
+        "3500만 달러 신규 펀딩 발표"
       ]
     },
     {
-      "title": "Jeff Bezos’ Blue Origin raises $10B+ in first outside funding round",
-      "url": "https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/",
+      "title": "AI agent safety startup White Circle closes $60M investment",
+      "url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
       "source": "SiliconANGLE",
       "date": "12/08",
-      "insight": "블루오리진, 첫 외부 투자로 100억 달러 이상 유치해 주목",
-      "takeaway": "블루오리진, 첫 외부 투자로 100억 달러 이상 유치해 주목",
+      "insight": "AI 에이전트 안전성 스타트업 White Circle, DST 주도 6000만 달러 투자 유치",
+      "takeaway": "AI 에이전트 안전성 스타트업 White Circle, DST 주도 6000만 달러 투자 유치",
       "bullets": [
-        "시리즈 A 라운드로 100억 달러 이상 조달",
-        "Coatue와 제프 베이조스가 라운드 주도",
-        "블루오리진 창립 이래 첫 외부 투자 유치"
+        "White Circle, AI 에이전트 안전성 전문 스타트업",
+        "DST Global Partners 주도로 6000만 달러 투자 유치",
+        "BOND, QuantumLight 등 복수 투자사 참여"
       ]
     },
     {
-      "title": "AI employee startup Viktor bags $100M in fresh funding",
-      "url": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+      "title": "Atom Computing raises $355M to bring capable fault-tolerant quantum computing to the world",
+      "url": "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/",
       "source": "SiliconANGLE",
-      "date": "12/07",
-      "insight": "AI 직원 스타트업 Viktor, 10개월 만에 20억 달러 가치 달성",
-      "takeaway": "AI 직원 스타트업 Viktor, 10개월 만에 20억 달러 가치 달성",
+      "date": "12/08",
+      "insight": "내결함성 양자컴퓨팅 Atom Computing, 59억 달러 밸류로 3.55억 달러 조달",
+      "takeaway": "내결함성 양자컴퓨팅 Atom Computing, 59억 달러 밸류로 3.55억 달러 조달",
       "bullets": [
-        "시리즈 B로 1억 달러 조달, 기업가치 20억 달러",
-        "AI 직원 'Viktor'를 제품으로 내세운 스타트업",
-        "직전 라운드 후 불과 10개월 만에 대형 투자 유치"
+        "유틸리티 규모 내결함성 양자컴퓨팅 기업",
+        "3억 5500만 달러 후기 단계 펀딩 완료",
+        "포스트머니 밸류에이션 59억 달러 달성"
       ]
     },
     {
-      "title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
-      "url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+      "title": "Inco AI raises $45M seed round to automate AI inference optimization at scale",
+      "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
       "source": "SiliconANGLE",
-      "date": "12/07",
-      "insight": "AI 학습 데이터 큐레이션 스타트업, 유니콘 등극으로 시장 주목",
-      "takeaway": "AI 학습 데이터 큐레이션 스타트업, 유니콘 등극으로 시장 주목",
+      "date": "12/08",
+      "insight": "AI 추론 최적화 스타트업 Inco AI, 출범과 동시에 4500만 달러 시드 확보",
+      "takeaway": "AI 추론 최적화 스타트업 Inco AI, 출범과 동시에 4500만 달러 시드 확보",
       "bullets": [
-        "DatologyAI, 1억 달러 조달로 기업가치 10억 달러 달성",
-        "기업이 자체 AI 모델 학습할 수 있도록 지원",
-        "자금으로 사업 규모 확장 계획"
-      ]
-    },
-    {
-      "title": "Kora Security launches with $20M to build and run AI agents for security teams",
-      "url": "https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/",
-      "source": "SiliconANGLE",
-      "date": "12/07",
-      "insight": "AI 에이전트 기반 보안 스타트업, 2000만 달러로 정식 출범",
-      "takeaway": "AI 에이전트 기반 보안 스타트업, 2000만 달러로 정식 출범",
-      "bullets": [
-        "Kora Security, 2000만 달러 조달하며 공식 런칭",
-        "기업 보안팀 대상 AI 에이전트 구축·운영 서비스 제공",
-        "2024년 7월 설립된 초기 단계 스타트업"
-      ]
-    },
-    {
-      "title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
-      "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
-      "source": "SiliconANGLE",
-      "date": "12/07",
-      "insight": "비엔비디아 칩 AI 최적화 스타트업, 반도체 선택지 다양화 기여",
-      "takeaway": "비엔비디아 칩 AI 최적화 스타트업, 반도체 선택지 다양화 기여",
-      "bullets": [
-        "Hoid, 시드 라운드로 780만 달러 조달",
-        "비엔비디아 칩에서도 AI 모델 자동 최적화 지원",
-        "개발자의 AI 칩 선택 폭을 넓히는 것이 목표"
+        "AI 에이전트로 고속 AI 추론 최적화·가속화",
+        "4500만 달러 시드 라운드로 신규 론칭",
+        "에이전틱 AI 실행 속도 향상에 초점"
       ]
     }
   ]

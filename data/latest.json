@@ -1,21 +1,21 @@
 {
-  "asOf": "2026-12-08",
-  "updated": "2026-12-08 16:52",
-  "fx": "환율 2026-12-08 · 시장환율   1 USD = ₩1,321.13   |   1 USD = 18,375.00 IDR   |   1 IDR = ₩0.07190",
+  "asOf": "2026-12-09",
+  "updated": "2026-12-09 16:52",
+  "fx": "환율 2026-12-09 · 시장환율   1 USD = ₩1,320.16   |   1 USD = 18,383.00 IDR   |   1 IDR = ₩0.07181",
   "attentionItems": [
     {
       "company": "차바이오텍",
-      "text": "5% 이상 주주의 주식 대량보유 상황 변동 공시 제출",
-      "impact": "지분구조 변동 가능성 확인 필요. 경영권 안정성 및 당사 지분 희석·가치 영향 점검 요",
+      "text": "차바이오텍 주식등의 대량보유상황 보고서 제출",
+      "impact": "5% 이상 주주 지분 변동으로 지분구조 변화 가능성 존재, 당사 보유 지분 희석 여부 확인 필요",
       "level": "mid",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000524"
     },
     {
       "company": "차AI헬스케어",
-      "text": "발행주식의 53%에 해당하는 보호예수 물량 해제 예정 안내공시",
-      "impact": "대규모 유통 물량 증가로 당사 보유 지분가치에 단기 하방 압력 발생 가능",
+      "text": "차AI헬스케어 2026년 6월 반기보고서 기재정정 공시 제출",
+      "impact": "정정 내용에 따라 반기 실적 수치가 변경될 수 있어 당사 보유 지분 평가 근거 재검토 필요",
       "level": "mid",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xSGRrOWxPeThJNlF5aGt5OUFLODhEU0lyWTNnSDlhXy11YnNaR0dBR1oyb3M3Sk9CRTBwOHpJYmU4ZHA5bF9pQQ?oc=5"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000359"
     }
   ],
   "companies": [
@@ -26,20 +26,20 @@
       "g": "B",
       "event": "대량보유 보고 외 특이사항 없음",
       "tags": [
-        "+3.57%",
+        "-1.85%",
         "당사 투자"
       ],
-      "priceText": "₩8,120",
-      "openText": "₩7,810",
+      "priceText": "₩7,970",
+      "openText": "₩8,010",
       "highText": "₩8,150",
-      "lowText": "₩7,580",
-      "prevCloseText": "₩7,840",
-      "changeText": "+₩280",
+      "lowText": "₩7,810",
+      "prevCloseText": "₩8,120",
+      "changeText": "-₩150",
       "thesis": "당사 투자 지분 보유. CGT(세포·유전자치료제)/CDMO(위탁개발생산) 사업 진행 및 자금조달 이슈 중점",
       "kpis": [
         [
           "종가",
-          "₩8,120",
+          "₩7,970",
           null
         ],
         [
@@ -49,32 +49,32 @@
         ],
         [
           "취득가대비",
-          "-36.59%",
+          "-37.76%",
           null
         ],
         [
           "전일대비",
-          "+3.57%",
+          "-1.85%",
           null
         ],
         [
           "전주대비",
-          "+2.53%",
+          "+0.63%",
           null
         ],
         [
           "거래량(20일比)",
-          "21.30만 · 0.77x",
+          "17.44만 · 0.63x",
           null
         ],
         [
           "시가총액",
-          "7,549억",
+          "7,410억",
           null
         ],
         [
           "52주 고점대비",
-          "-66.10%",
+          "-66.72%",
           null
         ]
       ],
@@ -89,19 +89,15 @@
         }
       ],
       "events": [
-        "5% 이상 주주 지분 변동 공시는 지분구조 변화 가능성을 시사하며 경영권 안정성 측면 모니터링 필요",
-        "K-Bio 센터 모집 등 오픈이노베이션 활동은 사업가치에 직접 영향 없는 홍보성 행사 수준"
+        "5% 이상 주주의 지분 변동 보고는 지분구조 변화 가능성을 시사하므로 내용 확인 필요",
+        "K-Bio 오픈이노베이션 센터 참여기업 모집은 CGT/CDMO 외부협력 확장 시도이나 사업가치 변화로 보기엔 이른 단계"
       ],
       "watch": [
-        "대량보유 보고자의 보유 목적(경영참여/단순투자) 확인",
-        "CGT/CDMO 신규 계약 또는 임상 진척 공시 여부",
-        "유상증자·CB 등 추가 자금조달 공시 여부"
+        "대량보유 보고서 보유 목적 및 주체 확인",
+        "CGT/CDMO 임상·수주 진척 공시 여부",
+        "기존 CB·증자 관련 추가 자금조달 계획"
       ],
       "spark": [
-        {
-          "date": "9/7",
-          "close": 8090.0
-        },
         {
           "date": "9/8",
           "close": 8130.0
@@ -349,11 +345,15 @@
         {
           "date": "12/8",
           "close": 8120.0
+        },
+        {
+          "date": "12/9",
+          "close": 7970.0
         }
       ],
       "avgCost": 12805,
       "currency": "KRW",
-      "exchangeLine": "KRX · 12/8 종가",
+      "exchangeLine": "KRX · 12/9 종가",
       "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000524",
       "sources": [
         {
@@ -363,22 +363,22 @@
           "date": "20261204"
         },
         {
+          "title": "나채범 한화손보 대표, ‘사람 살리는 금융’ 릴레이 캠페인 참여",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuWi1BVlNrQnhGbFRvSGNzdUxhQksya2VPNXJXLVc5SlJ6Rl9oWk9aTWl0eVVueWltbVNnQ0Jpd3IwM3Z2Tm1PdFNpczRYWDNyMXQyRjB3VkNhODVEMWYxOEVtaEplclU5?oc=5",
+          "source": "핀테크경제신문",
+          "date": "12/08"
+        },
+        {
+          "title": "[Who Is ?] 권혁웅 한화생명 대표이사 부회장",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00WXp4aGZXeERDR3Nna0Z6eTU1TEUtaEhZNnFjS01qcFJ2cXpIT0wxV3BhYTVqeW1mUzE2ZUI3VlltMXpOSzZNN0hhVGVhamdKZHJQNWl5aTlQbXRod09MN0pEQ2h6TGctMy1obVQ3eEhjcW8?oc=5",
+          "source": "비즈니스포스트",
+          "date": "12/08"
+        },
+        {
           "title": "[제약+] 차바이오텍, K-Bio 오픈이노베이션 센터 참여기업 모집 外 : 네이버 블로그",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS211MGRhTWxrMnpjRDJaNzVXajg5X3BzMWxUX2xvVWRyd0tFcmlmckF5Q2oyR01YdElqX2d4MTRzc0VpR081dGF6eGp4NTNVWHNJVVllZ0FCWGQ0WlRJcWxyWHVBRjRVVnNEa2dTeUU0a25wUTQ1YVlTYlFXMmtIcThqUWV1bnJXV2pLYVlUbw?oc=5",
           "source": "Naver Blog",
           "date": "12/08"
-        },
-        {
-          "title": "차바이오텍 주가 하락 중",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZdEM1U2o4VFp5NGZpUWdDcmY0NkszX1YzTFRIS3pyT2dYbWpEelJaVkJHSmRmdUFoMVJLNUozWmJLODlYeEIyWFhoM2Z2R1FTcEdDekNMd1prUGkyTEc4VTMyaXlKTl9hUzFZUDY5UTl1QjVu?oc=5",
-          "source": "아시아뉴스통신",
-          "date": "12/08"
-        },
-        {
-          "title": "차바이오텍, K-Bio 오픈이노베이션 센터 참여기업 모집",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NWl9pMFJZZEVVQjVCbDF4RXIyeDF2NEwwV3laTFMxTHdlZnRwSUtfQmR6UE11bFhlUjMtVE9qdWtKZVE5UEVPY0FhVFEyZERxdXdUMnVNOW9Wcjd5Rlp0QnZvNlZ3QVZXN1BWODRwbV_SAXRBVV95cUxPNTJxWXRZSzJjNnpONVc5cHgxTllhMlRVNk1JM19kUlduejY2Vzc2clludEtnY2pwSnYyRTUweTM4blhQaVQ2XzJKbVNLeHdkbzUyUGdiWlktSm5fQUFFU0tmdmFJY3hqS3F1SFAxTU90M0d6aA?oc=5",
-          "source": "주간한국",
-          "date": "12/07"
         }
       ],
       "archive30d": [
@@ -528,6 +528,13 @@
           "level": "mid",
           "date": "12/04",
           "collected_at": "2026-12-08"
+        },
+        {
+          "summary": "차바이오텍 주식등의 대량보유상황 보고서 제출",
+          "impact": "5% 이상 주주 지분 변동으로 지분구조 변화 가능성 존재, 당사 보유 지분 희석 여부 확인 필요",
+          "level": "mid",
+          "date": "12/04",
+          "collected_at": "2026-12-09"
         }
       ]
     },
@@ -536,22 +543,22 @@
       "name": "차AI헬스케어",
       "ticker": "025620",
       "g": "B",
-      "event": "보호예수 해제 물량 출회 리스크",
+      "event": "반기보고서 정정·의무보유 해제 주목",
       "tags": [
-        "+0.00%",
+        "+1.78%",
         "당사 투자"
       ],
-      "priceText": "₩5,060",
-      "openText": "₩4,800",
-      "highText": "₩5,120",
-      "lowText": "₩4,800",
+      "priceText": "₩5,150",
+      "openText": "₩5,020",
+      "highText": "₩5,240",
+      "lowText": "₩5,020",
       "prevCloseText": "₩5,060",
-      "changeText": "+₩0",
+      "changeText": "+₩90",
       "thesis": "당사 투자 지분 보유. 외부사업 확장 상황 중점",
       "kpis": [
         [
           "종가",
-          "₩5,060",
+          "₩5,150",
           null
         ],
         [
@@ -566,27 +573,27 @@
         ],
         [
           "전일대비",
-          "+0.00%",
+          "+1.78%",
           null
         ],
         [
           "전주대비",
-          "-1.36%",
+          "+0.39%",
           null
         ],
         [
           "거래량(20일比)",
-          "6.11천 · 1.02x",
+          "2.24천 · 0.36x",
           null
         ],
         [
           "시가총액",
-          "921억",
+          "937억",
           null
         ],
         [
           "52주 고점대비",
-          "-64.93%",
+          "-64.31%",
           null
         ]
       ],
@@ -601,19 +608,15 @@
         }
       ],
       "events": [
-        "발행주식의 53% 보호예수 해제는 대규모 매도 압력으로 이어질 수 있어 당사 지분가치에 단기 하방 리스크",
-        "안내공시 성격으로 사업 전환 진척과 무관하나 수급 훼손이 지분가치 평가에 부정적 영향 가능"
+        "반기보고서 기재정정은 재무수치 변경 가능성을 내포하며 실적 추이 재확인이 필요",
+        "의무보유 해제로 약 970만 주 출회 가능성이 생겨 단기 수급 부담이 될 수 있고, 지분가치에 간접 영향"
       ],
       "watch": [
-        "보호예수 해제 후 실제 매도 물량 및 주가 영향 추이",
-        "헬스케어 사업 고객사·파트너십 신규 발표 여부",
-        "최근 분기 매출·영업손익 추이 공시 확인"
+        "반기보고서 정정 항목 및 수치 변동 내용",
+        "의무보유 해제 물량 실제 매도 여부",
+        "사업확장(신규 고객사·파트너십) 공시 여부"
       ],
       "spark": [
-        {
-          "date": "9/7",
-          "close": 4660.0
-        },
         {
           "date": "9/8",
           "close": 4645.0
@@ -861,13 +864,23 @@
         {
           "date": "12/8",
           "close": 5060.0
+        },
+        {
+          "date": "12/9",
+          "close": 5150.0
         }
       ],
       "avgCost": null,
       "currency": "KRW",
-      "exchangeLine": "KRX · 12/8 종가",
-      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800577",
+      "exchangeLine": "KRX · 12/9 종가",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000359",
       "sources": [
+        {
+          "title": "[기재정정]반기보고서 (2026.06)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000359",
+          "source": "DART",
+          "date": "20261209"
+        },
         {
           "title": "기타안내사항(안내공시)",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800577",
@@ -875,10 +888,16 @@
           "date": "20261208"
         },
         {
-          "title": "차AI헬스케어 발행주식 53% 보호예수 풀린다",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xSGRrOWxPeThJNlF5aGt5OUFLODhEU0lyWTNnSDlhXy11YnNaR0dBR1oyb3M3Sk9CRTBwOHpJYmU4ZHA5bF9pQQ?oc=5",
-          "source": "아이뉴스24",
-          "date": "12/07"
+          "title": "차AI헬스케어, 자기주식 10,488주 소각 예정…2027년 9월 5일까지",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tVGt4Y21DcHlsTVBpdmpfYnh3VTZqOFdTZGV0dHBYOWJINDhBbUc5TGRyTWZacE1SYW8yX0xDWGR2eE84VFRQNm1Ra0JjWndRN1NIQXd1RDNEODN1dFZKVC1wT0JBeDNoN3AxNQ?oc=5",
+          "source": "파이낸스투데이",
+          "date": "12/09"
+        },
+        {
+          "title": "차AI헬스케어, 메타엑스1호조합 9,724,473주 의무보유 해제… 2026년 12월 11일",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XbFZ2UUZXMlRmSVQ3QTNGaU0yanAyTTY5aWZ2R3FHWXM2RDdmMS0zbWVQSUJ6T3NOZ190Z095UW1MSEZ1WGFtV1hKanhBc1g0S1FlaVQ3SWJaWTJOME1pdUN0ei02c0VhY0xqVw?oc=5",
+          "source": "파이낸스투데이",
+          "date": "12/08"
         }
       ],
       "archive30d": [
@@ -951,6 +970,20 @@
           "level": "mid",
           "date": "12/07",
           "collected_at": "2026-12-08"
+        },
+        {
+          "summary": "차AI헬스케어 2026년 6월 반기보고서 기재정정 공시 제출",
+          "impact": "정정 내용에 따라 반기 실적 수치가 변경될 수 있어 당사 보유 지분 평가 근거 재검토 필요",
+          "level": "mid",
+          "date": "12/09",
+          "collected_at": "2026-12-09"
+        },
+        {
+          "summary": "메타엑스1호조합 보유 차AI헬스케어 주식 약 972만 주의 의무보유 2026년 12월 11일 해제 예정",
+          "impact": "대규모 물량 출회 가능성으로 당사 보유 지분 평가액에 단기 하방 압력이 발생할 수 있음",
+          "level": "mid",
+          "date": "12/08",
+          "collected_at": "2026-12-09"
         }
       ]
     },
@@ -961,21 +994,21 @@
       "g": "C",
       "event": "주요 변동 없음",
       "tags": [
-        "-3.20%",
+        "+0.82%",
         "벤치마크"
       ],
-      "priceText": "$37.86",
-      "openText": "$38.00",
-      "highText": "$38.86",
-      "lowText": "$37.59",
-      "prevCloseText": "$39.11",
-      "changeText": "-$1.25",
+      "priceText": "$38.17",
+      "openText": "$38.50",
+      "highText": "$38.66",
+      "lowText": "$37.00",
+      "prevCloseText": "$37.86",
+      "changeText": "+$0.31",
       "thesis": "디지털 손보 벤치마크. IFP 성장률, Loss Ratio, EBITDA 흑자전환 시점 중점",
       "kpis": [
         [
           "종가",
-          "$37.86",
-          "₩50,018"
+          "$38.17",
+          "₩50,391"
         ],
         [
           "취득가",
@@ -989,27 +1022,27 @@
         ],
         [
           "전일대비",
-          "-3.20%",
+          "+0.82%",
           null
         ],
         [
           "전주대비",
-          "-3.20%",
+          "-2.40%",
           null
         ],
         [
           "거래량(20일比)",
-          "101.43만 · 0.66x",
+          "82.42만 · 0.55x",
           null
         ],
         [
           "시가총액",
-          "$2.95B",
-          "3.90조"
+          "$2.97B",
+          "3.93조"
         ],
         [
           "52주 고점대비",
-          "-62.10%",
+          "-61.79%",
           null
         ]
       ],
@@ -1027,15 +1060,11 @@
         "공시·기사 기준 특이사항 없음"
       ],
       "watch": [
-        "IFP 성장률 및 Loss Ratio 분기 발표 일정",
-        "EBITDA 흑자전환 시점 관련 가이던스 업데이트",
-        "벤치마크 대비 디지털 손보 사업모델 차별점 변화"
+        "IFP 성장률 및 분기 실적 발표 일정",
+        "Loss Ratio 구조적 개선 여부 확인",
+        "EBITDA 흑자전환 시점 가이던스 변화"
       ],
       "spark": [
-        {
-          "date": "9/9",
-          "close": 49.22
-        },
         {
           "date": "9/10",
           "close": 49.61
@@ -1283,34 +1312,38 @@
         {
           "date": "12/7",
           "close": 37.86
+        },
+        {
+          "date": "12/8",
+          "close": 38.17
         }
       ],
       "avgCost": null,
       "currency": "USD",
-      "exchangeLine": "NYSE · 12/7 종가 (ET)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS13WEllR2FSNXY5d05STUdxR2xZZDlZdmw2SHdSZTRQa1dPUjJKcUQ1QTk1OVJvcXpXVEtyS0lhS3RLc2RfdGdmRS0tb0xRN3FiYjNBcDhLNU8zSHd5dDFSYWlZaUlBZHpWVHA4cTBwQnRRSUE5bEVWNGM5TWNJeXVtWlhmdXk4NXAtdGJYTzlkUHhETjJ6cUctY3EtV1FYOV9MaTN2MllyMHpHY3pwdDBpQnZEMklSNjljdGVrclRIMUlIZ1BKenFSaVJTb2VwZHczUQ?oc=5",
+      "exchangeLine": "NYSE · 12/8 종가 (ET)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjcU5EM2xZaFVNM0NYUUw3WS1YeU4ybEwzeFgxR2wxWUJZdjNqbnJMdGJpOVNoSGRVMWVCYXZOMnlIT3FrVGhBUDZsVzdaU3lSOHltc3RQbC02VmZyZzJQTTFWQmE2dw?oc=5",
       "sources": [
         {
-          "title": "Form 4 루멘 Inc: John Sheldon Peters (Chief Insurance Officer) For: 3 December",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS13WEllR2FSNXY5d05STUdxR2xZZDlZdmw2SHdSZTRQa1dPUjJKcUQ1QTk1OVJvcXpXVEtyS0lhS3RLc2RfdGdmRS0tb0xRN3FiYjNBcDhLNU8zSHd5dDFSYWlZaUlBZHpWVHA4cTBwQnRRSUE5bEVWNGM5TWNJeXVtWlhmdXk4NXAtdGJYTzlkUHhETjJ6cUctY3EtV1FYOV9MaTN2MllyMHpHY3pwdDBpQnZEMklSNjljdGVrclRIMUlIZ1BKenFSaVJTb2VwZHczUQ?oc=5",
-          "source": "Investing.com Nigeria",
+          "title": "루멘 Dec 2026 38.000 call (루멘261211C00038000) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjcU5EM2xZaFVNM0NYUUw3WS1YeU4ybEwzeFgxR2wxWUJZdjNqbnJMdGJpOVNoSGRVMWVCYXZOMnlIT3FrVGhBUDZsVzdaU3lSOHltc3RQbC02VmZyZzJQTTFWQmE2dw?oc=5",
+          "source": "Yahoo Finance Australia",
+          "date": "12/09"
+        },
+        {
+          "title": "루멘 Dec 2026 39.000 call (루멘261231C00039000) interactive stock chart",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VREZQTEZTUnEyLVYzRG9GYmZvajBvODB3THZvNEVsckVyZHJsR3NHQ3dMb1lGblQza1BoM040VXhHR29EOTUyR3pYQUlWM1lmWHlUUk0xNkhvTkpyWDN6a1VTYjlfbE1va25fQXJB?oc=5",
+          "source": "Yahoo Finance UK",
           "date": "12/08"
         },
         {
-          "title": "루멘 officer Maya Prosor sells $46,023 in common stock By Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFphUlhZaHRTcGNuMk5abUppbXdfbXhpNjVhTzRhOXEzclluMjd3cjk3SHFsTGVnUmtuUnJWci1SYU54YkI5cmdHRl95bUY0ZG5MY3lnMlIydUY5SlF2d0VjZTlSbXpPTlRaRzVpQ013UUpvZlhsYV9tbnR2Yll0Q1R1LVdLektoTVVsY05ESUNFMHlvY2I3czFpQjgxejdCV1ZTODZCYTAydkZtTzhmRWVIZk1pR3VN?oc=5",
-          "source": "Investing.com Nigeria",
-          "date": "12/08"
-        },
-        {
-          "title": "루멘 Dec 2026 52.000 call (루멘261231C00052000) stock price, news, quote and history",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DME9odDVwYlY5WG5Td0ZfZmJ6U0JTcUgxMkJaREhZeHh5RzZGMnZTU25FNm55R25KeU5rZ1A5UjU3akJISmFyMEdJal9ER3NDNUxka0h3YlgyT3NpN1VtaTByc2lLZw?oc=5",
+          "title": "루멘 Dec 2026 39.000 call (루멘261231C00039000) interactive stock chart",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rTVEzckp6d3ZXbWdseTl2ZHNKWWdWS3dROEVSQU1hVUktZmZOVmMzaHFMb3ZGVUo3eURUMzljbzQ5SE5EOHVNaUEzU2tON3NmTWRyUFhLLVY4bTVfQjJMbnU0cG9lcHVQR2w3QkdR?oc=5",
           "source": "Yahoo Finance Australia",
           "date": "12/08"
         },
         {
-          "title": "루멘 Jan 2028 135.000 put (루멘280121P00135000) Seasonal returns chart",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yVHhQTTZRRkxwRVRSODJkRVNaUGZEd3ZORmlGRERTN2hNRU83X19pSmhTaXRVY09jcERiaGxOaXEtdEdfek9OQUZNSmJqN2NQUzM0ZzhmRnFESU5oZ2dwcXo2WkpKRWFCQjF1MGFsR2t5MnpWT1E?oc=5",
+          "title": "루멘 Mar 2027 95.000 put (루멘270319P00095000) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Gd2RMcDB4WC1hUGlURFhDOXdydmJBM0JTYUQ4SHJCNURxVkxvNGoyTW5IZFc2YnJLbGtCbjVHajZfMlNxektsZGY0a2diT0JZaWYzN1FuTUxLdDEwLWp5RW1wRlhiUQ?oc=5",
           "source": "Yahoo Finance UK",
           "date": "12/08"
         }
@@ -1423,15 +1456,15 @@
       "g": "C",
       "event": "주요 변동 없음",
       "tags": [
-        "+0.82%",
+        "+0.00%",
         "자회사"
       ],
       "priceText": "Rp615",
-      "openText": "Rp610",
-      "highText": "Rp630",
-      "lowText": "Rp610",
-      "prevCloseText": "Rp610",
-      "changeText": "+Rp5",
+      "openText": "Rp615",
+      "highText": "Rp615",
+      "lowText": "Rp580",
+      "prevCloseText": "Rp615",
+      "changeText": "+Rp0",
       "thesis": "당사 자회사(지분 61.5%, 2025.12 연결 편입). GWP 성장, 손해율/CR, OJK 규제 및 자본 적정성 중점",
       "kpis": [
         [
@@ -1451,7 +1484,7 @@
         ],
         [
           "전일대비",
-          "+0.82%",
+          "+0.00%",
           null
         ],
         [
@@ -1467,11 +1500,11 @@
         [
           "시가총액",
           "Rp1.8조",
-          "1,327억"
+          "1,325억"
         ],
         [
           "52주 고점대비",
-          "-30.66%",
+          "-25.26%",
           null
         ]
       ],
@@ -1489,15 +1522,11 @@
         "공시·기사 기준 특이사항 없음"
       ],
       "watch": [
-        "OJK 규제 변경 사항 모니터링",
-        "RBC 비율 최신 수치 확인",
-        "PIKK 개정 관련 추가 가이드라인 발표 여부"
+        "OJK 규제 변화 및 PIKK 개정 동향",
+        "자본적정성(RBC) 수치 변동",
+        "GWP 및 손해율 분기 실적 추이"
       ],
       "spark": [
-        {
-          "date": "9/10",
-          "close": 645.0
-        },
         {
           "date": "9/11",
           "close": 645.0
@@ -1745,11 +1774,15 @@
         {
           "date": "12/7",
           "close": 615.0
+        },
+        {
+          "date": "12/8",
+          "close": 615.0
         }
       ],
       "avgCost": 653.8,
       "currency": "IDR",
-      "exchangeLine": "IDX · 12/7 종가 (WIB)",
+      "exchangeLine": "IDX · 12/8 종가 (WIB)",
       "sourceUrl": null,
       "sources": [],
       "archive30d": []
@@ -3638,6 +3671,6 @@
         "comment": "FY24 당사 당기순이익 3,823억 (4개사 중 4위), 보험손익 3,982억"
       }
     },
-    "updated": "2026-12-08 16:56"
+    "updated": "2026-12-09 16:56"
   }
 }
