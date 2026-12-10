@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-09 16:52",
+  "updated": "2026-12-10 18:30",
   "items": [
     {
-      "title": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition",
-      "url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+      "title": "Vibe coding startup Hercules raises $41M in funding",
+      "url": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/",
+      "source": "SiliconANGLE",
+      "date": "12/10",
+      "insight": "기업용 바이브 코딩 플랫폼, General Catalyst 주도 $41M 조달",
+      "takeaway": "기업용 바이브 코딩 플랫폼, General Catalyst 주도 $41M 조달",
+      "bullets": [
+        "Hercules, 기업 대상 바이브 코딩 플랫폼 운영",
+        "General Catalyst 주도 시리즈 A 라운드",
+        "총 조달액 4100만 달러"
+      ]
+    },
+    {
+      "title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+      "url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
       "source": "SiliconANGLE",
       "date": "12/09",
-      "insight": "삼성, 역대 최대 규모 145억 달러 냉각 기술 기업 인수",
-      "takeaway": "삼성, 역대 최대 규모 145억 달러 냉각 기술 기업 인수",
+      "insight": "AI 에이전트·핵심 인프라 보호 제로트러스트 보안사 $65M 유치",
+      "takeaway": "AI 에이전트·핵심 인프라 보호 제로트러스트 보안사 $65M 유치",
       "bullets": [
-        "삼성전자, Modexus Solutions 145억 달러에 인수 합의",
-        "삼성 역사상 최대 규모 M&A 거래",
-        "냉각 기술 분야 전략적 역량 확보 목적"
+        "신원 기반 제로트러스트 보안 플랫폼 제공",
+        "핵심 인프라 및 AI 에이전트 보호에 특화",
+        "6500만 달러 신규 투자 유치 발표"
       ]
     },
     {
-      "title": "Overland AI raises $360M to develop autonomous military vehicles",
-      "url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/",
+      "title": "Exa raises $500M more to help AI applications search the web",
+      "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
       "source": "SiliconANGLE",
       "date": "12/09",
-      "insight": "군용 자율주행 스타트업, Benchmark 주도 3.6억 달러 대형 투자 유치",
-      "takeaway": "군용 자율주행 스타트업, Benchmark 주도 3.6억 달러 대형 투자 유치",
+      "insight": "AI 웹 검색 스타트업 Exa, 기업가치 $7B에 $500M 추가 조달",
+      "takeaway": "AI 웹 검색 스타트업 Exa, 기업가치 $7B에 $500M 추가 조달",
       "bullets": [
-        "Overland AI, 미군용 자율주행차 개발 스타트업",
-        "총 3억 6천만 달러 펀딩 유치",
-        "이 중 3억 달러는 Benchmark 주도 에쿼티 라운드"
+        "AI 애플리케이션용 검색 도구 개발사",
+        "Menlo Ventures 주도 5억 달러 투자 유치",
+        "기업가치 70억 달러로 평가"
       ]
     },
     {
-      "title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
-      "url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+      "title": "World Mechanics debuts with $30M to open the black box of physical AI",
+      "url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
       "source": "SiliconANGLE",
-      "date": "12/08",
-      "insight": "AI 에이전트 최소권한 보안 스타트업 Formal, 3500만 달러 조달",
-      "takeaway": "AI 에이전트 최소권한 보안 스타트업 Formal, 3500만 달러 조달",
+      "date": "12/09",
+      "insight": "물리적 AI 해석 가능성 연구 신생사, $30M 조달로 공식 출범",
+      "takeaway": "물리적 AI 해석 가능성 연구 신생사, $30M 조달로 공식 출범",
       "bullets": [
-        "네트워크 계층에서 AI 에이전트 데이터 접근 보안 제공",
-        "기업 데이터 보호 플랫폼 운영",
-        "3500만 달러 신규 펀딩 발표"
+        "물리 세계 AI의 블랙박스 해소 목표",
+        "World Mechanics PBC 오늘 공식 론칭",
+        "3000만 달러 신규 펀딩 확보"
       ]
     },
     {
-      "title": "AI agent safety startup White Circle closes $60M investment",
-      "url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
+      "title": "LiteLLM raises $24.7M to help companies control AI access and spending",
+      "url": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
       "source": "SiliconANGLE",
-      "date": "12/08",
-      "insight": "AI 에이전트 안전성 스타트업 White Circle, DST 주도 6000만 달러 투자 유치",
-      "takeaway": "AI 에이전트 안전성 스타트업 White Circle, DST 주도 6000만 달러 투자 유치",
+      "date": "12/09",
+      "insight": "AI 모델 접근·비용 통제 오픈소스 게이트웨이, $24.7M 초기 투자 유치",
+      "takeaway": "AI 모델 접근·비용 통제 오픈소스 게이트웨이, $24.7M 초기 투자 유치",
       "bullets": [
-        "White Circle, AI 에이전트 안전성 전문 스타트업",
-        "DST Global Partners 주도로 6000만 달러 투자 유치",
-        "BOND, QuantumLight 등 복수 투자사 참여"
+        "앱과 AI 모델 사이 프록시·게이트웨이 역할",
+        "AI 접근 권한 및 지출 관리 기능 제공",
+        "2470만 달러 초기 라운드 완료"
       ]
     },
     {
-      "title": "Atom Computing raises $355M to bring capable fault-tolerant quantum computing to the world",
-      "url": "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/",
+      "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
+      "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
       "source": "SiliconANGLE",
-      "date": "12/08",
-      "insight": "내결함성 양자컴퓨팅 Atom Computing, 59억 달러 밸류로 3.55억 달러 조달",
-      "takeaway": "내결함성 양자컴퓨팅 Atom Computing, 59억 달러 밸류로 3.55억 달러 조달",
+      "date": "12/09",
+      "insight": "전자 제조용 정밀 로봇 파운데이션 모델, 학습 기간 수개월→하루로 단축",
+      "takeaway": "전자 제조용 정밀 로봇 파운데이션 모델, 학습 기간 수개월→하루로 단축",
       "bullets": [
-        "유틸리티 규모 내결함성 양자컴퓨팅 기업",
-        "3억 5500만 달러 후기 단계 펀딩 완료",
-        "포스트머니 밸류에이션 59억 달러 달성"
-      ]
-    },
-    {
-      "title": "Inco AI raises $45M seed round to automate AI inference optimization at scale",
-      "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
-      "source": "SiliconANGLE",
-      "date": "12/08",
-      "insight": "AI 추론 최적화 스타트업 Inco AI, 출범과 동시에 4500만 달러 시드 확보",
-      "takeaway": "AI 추론 최적화 스타트업 Inco AI, 출범과 동시에 4500만 달러 시드 확보",
-      "bullets": [
-        "AI 에이전트로 고속 AI 추론 최적화·가속화",
-        "4500만 달러 시드 라운드로 신규 론칭",
-        "에이전틱 AI 실행 속도 향상에 초점"
+        "시애틀 기반 Reflection Robotics 오늘 출범",
+        "제조 로봇 파운데이션 모델 최초 공개",
+        "새 워크플로 학습에 하루면 충분"
       ]
     }
   ]
