@@ -1,17 +1,69 @@
 {
-  "updated": "2026-12-10 18:30",
+  "updated": "2026-12-11 19:54",
   "items": [
+    {
+      "title": "ZaiNar reels in $190M to track robots’ location with wireless networks",
+      "url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
+      "source": "SiliconANGLE",
+      "date": "12/11",
+      "insight": "무선 네트워크 기반 로봇 위치추적 스타트업 ZaiNar, 1900억 대형 투자 유치",
+      "takeaway": "무선 네트워크 기반 로봇 위치추적 스타트업 ZaiNar, 1900억 대형 투자 유치",
+      "bullets": [
+        "ZaiNar, 무선망으로 로봇 위치 추적하는 소프트웨어 보유",
+        "1억 9000만 달러 규모 펀딩 성공",
+        "著名 VC 스티브 저벳슨 참여"
+      ]
+    },
+    {
+      "title": "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs",
+      "url": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+      "source": "SiliconANGLE",
+      "date": "12/11",
+      "insight": "AI 에이전트 보안 스타트업 Runlayer, 빅테크 투자자 참여로 900억 조달",
+      "takeaway": "AI 에이전트 보안 스타트업 Runlayer, 빅테크 투자자 참여로 900억 조달",
+      "bullets": [
+        "AI 보안 스타트업 Runlayer, 9000만 달러 유치",
+        "ICONIQ, Khosla, 마이크로소프트 주요 인사 참여",
+        "에이전틱 AI 보안 분야 주목도 상승"
+      ]
+    },
+    {
+      "title": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades",
+      "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+      "source": "SiliconANGLE",
+      "date": "12/10",
+      "insight": "ERP 업그레이드 가속화 AI 툴 Conduct, 시리즈B로 유니콘 등극",
+      "takeaway": "ERP 업그레이드 가속화 AI 툴 Conduct, 시리즈B로 유니콘 등극",
+      "bullets": [
+        "Conduct AI, 1억 달러 시리즈B 조달",
+        "기업가치 13억 5000만 달러 달성",
+        "ICONIQ이 이번 라운드 단독 리드"
+      ]
+    },
+    {
+      "title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+      "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+      "source": "SiliconANGLE",
+      "date": "12/10",
+      "insight": "이미지 AI 선도 Black Forest Labs, 로봇 학습 연구소 Mimic 인수로 영역 확장",
+      "takeaway": "이미지 AI 선도 Black Forest Labs, 로봇 학습 연구소 Mimic 인수로 영역 확장",
+      "bullets": [
+        "Black Forest Labs, FLUX 오픈소스 AI 모델로 유명",
+        "취리히 기반 로봇 학습 연구소 Mimic Robotics 인수",
+        "차세대 학습 시스템 구축 목표"
+      ]
+    },
     {
       "title": "Vibe coding startup Hercules raises $41M in funding",
       "url": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/",
       "source": "SiliconANGLE",
       "date": "12/10",
-      "insight": "기업용 바이브 코딩 플랫폼, General Catalyst 주도 $41M 조달",
-      "takeaway": "기업용 바이브 코딩 플랫폼, General Catalyst 주도 $41M 조달",
+      "insight": "기업용 바이브 코딩 플랫폼 Hercules, General Catalyst 주도로 410억 조달",
+      "takeaway": "기업용 바이브 코딩 플랫폼 Hercules, General Catalyst 주도로 410억 조달",
       "bullets": [
         "Hercules, 기업 대상 바이브 코딩 플랫폼 운영",
-        "General Catalyst 주도 시리즈 A 라운드",
-        "총 조달액 4100만 달러"
+        "4100만 달러 시리즈A 완료",
+        "General Catalyst가 라운드 리드"
       ]
     },
     {
@@ -19,64 +71,12 @@
       "url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
       "source": "SiliconANGLE",
       "date": "12/09",
-      "insight": "AI 에이전트·핵심 인프라 보호 제로트러스트 보안사 $65M 유치",
-      "takeaway": "AI 에이전트·핵심 인프라 보호 제로트러스트 보안사 $65M 유치",
+      "insight": "중요 인프라·AI 에이전트 보호 전문 Xage Security, 650억 추가 투자 유치",
+      "takeaway": "중요 인프라·AI 에이전트 보호 전문 Xage Security, 650억 추가 투자 유치",
       "bullets": [
-        "신원 기반 제로트러스트 보안 플랫폼 제공",
-        "핵심 인프라 및 AI 에이전트 보호에 특화",
-        "6500만 달러 신규 투자 유치 발표"
-      ]
-    },
-    {
-      "title": "Exa raises $500M more to help AI applications search the web",
-      "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
-      "source": "SiliconANGLE",
-      "date": "12/09",
-      "insight": "AI 웹 검색 스타트업 Exa, 기업가치 $7B에 $500M 추가 조달",
-      "takeaway": "AI 웹 검색 스타트업 Exa, 기업가치 $7B에 $500M 추가 조달",
-      "bullets": [
-        "AI 애플리케이션용 검색 도구 개발사",
-        "Menlo Ventures 주도 5억 달러 투자 유치",
-        "기업가치 70억 달러로 평가"
-      ]
-    },
-    {
-      "title": "World Mechanics debuts with $30M to open the black box of physical AI",
-      "url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
-      "source": "SiliconANGLE",
-      "date": "12/09",
-      "insight": "물리적 AI 해석 가능성 연구 신생사, $30M 조달로 공식 출범",
-      "takeaway": "물리적 AI 해석 가능성 연구 신생사, $30M 조달로 공식 출범",
-      "bullets": [
-        "물리 세계 AI의 블랙박스 해소 목표",
-        "World Mechanics PBC 오늘 공식 론칭",
-        "3000만 달러 신규 펀딩 확보"
-      ]
-    },
-    {
-      "title": "LiteLLM raises $24.7M to help companies control AI access and spending",
-      "url": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
-      "source": "SiliconANGLE",
-      "date": "12/09",
-      "insight": "AI 모델 접근·비용 통제 오픈소스 게이트웨이, $24.7M 초기 투자 유치",
-      "takeaway": "AI 모델 접근·비용 통제 오픈소스 게이트웨이, $24.7M 초기 투자 유치",
-      "bullets": [
-        "앱과 AI 모델 사이 프록시·게이트웨이 역할",
-        "AI 접근 권한 및 지출 관리 기능 제공",
-        "2470만 달러 초기 라운드 완료"
-      ]
-    },
-    {
-      "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
-      "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
-      "source": "SiliconANGLE",
-      "date": "12/09",
-      "insight": "전자 제조용 정밀 로봇 파운데이션 모델, 학습 기간 수개월→하루로 단축",
-      "takeaway": "전자 제조용 정밀 로봇 파운데이션 모델, 학습 기간 수개월→하루로 단축",
-      "bullets": [
-        "시애틀 기반 Reflection Robotics 오늘 출범",
-        "제조 로봇 파운데이션 모델 최초 공개",
-        "새 워크플로 학습에 하루면 충분"
+        "Xage, 제로트러스트 기반 신원 보안 플랫폼 운영",
+        "6500만 달러 펀딩 발표",
+        "핵심 인프라 및 AI 에이전트 보호에 특화"
       ]
     }
   ]
