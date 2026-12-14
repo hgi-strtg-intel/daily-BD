@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-07 13:08",
+  "updated": "2026-12-14 19:37",
   "articles": [
+    {
+      "publisher": "McKinsey",
+      "type": "consulting",
+      "title": "A new way to forecast and shape the future",
+      "category": "인슈어테크·AI",
+      "takeaway": "AI로 예측의 숨겨진 가정을 드러내 의사결정 품질을 높일 수 있다.",
+      "bullets": [
+        "예측을 비즈니스 결정에 직접 연결하는 새로운 접근법 제시",
+        "AI가 예측 모델 내 암묵적 가정을 가시화해 오류 감소",
+        "보험 언더라이팅·손해율 예측 모델 고도화에 직접 적용 가능"
+      ],
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
+      "date": "12/14",
+      "collected_at": "2026-12-14"
+    },
+    {
+      "publisher": "McKinsey",
+      "type": "consulting",
+      "title": "How Visma is building a software business for the AI era",
+      "category": "글로벌 동향",
+      "takeaway": "AI 시대 소프트웨어 기업의 M&A·조직 혁신 전략이 보험 디지털화에 시사점을 준다.",
+      "bullets": [
+        "Visma CEO가 AI 전환기 인수합병 및 혁신 운영 원칙 공유",
+        "변화에 유연한 조직 설계가 AI 도입 성패의 핵심 요소",
+        "보험사 IT·디지털 자회사 확장 전략 수립 시 참고 가능"
+      ],
+      "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
+      "date": "12/14",
+      "collected_at": "2026-12-14"
+    },
+    {
+      "publisher": "Bain",
+      "type": "consulting",
+      "title": "2026 Holiday Shopping Trends: Value Seekers Check Every Price Twice",
+      "category": "글로벌 동향",
+      "takeaway": "AI 활용 가격 비교 소비자 증가로 보험 가격경쟁력 관리 필요성이 높아진다.",
+      "bullets": [
+        "소비자가 AI로 실시간 가격 비교하며 가치 중심 구매 강화",
+        "가격 민감도 상승은 보험 갱신율 및 이탈률에도 영향 가능",
+        "다이렉트 채널·비교 플랫폼 경쟁 심화 대비 전략 필요"
+      ],
+      "url": "https://www.bain.com/insights/value-seekers-shopping-trends-holiday-2026-infographic/",
+      "date": "12/11",
+      "collected_at": "2026-12-14"
+    },
+    {
+      "publisher": "Bain",
+      "type": "consulting",
+      "title": "CFOs Must Manage AI Agents Like Employees",
+      "category": "인슈어테크·AI",
+      "takeaway": "AI 에이전트를 직원처럼 예산·책임자를 부여해 비용을 통제해야 한다.",
+      "bullets": [
+        "에이전트별 전담 오너(owner) 지정으로 거버넌스 강화 권고",
+        "명확한 예산 배분 없이 AI 에이전트 확산 시 비용 급증 위험",
+        "보험사 AI 도입 단계에서 CFO 주도 비용 관리 체계 선제 구축 필요"
+      ],
+      "url": "https://www.bain.com/insights/cfos-must-manage-ai-agents-like-employees/",
+      "date": "12/11",
+      "collected_at": "2026-12-14"
+    },
+    {
+      "publisher": "보험연구원(KIRI)",
+      "type": "research_institute",
+      "title": "금리 상승과 지급여력비율 회복이 공동재보험에 미치는 영향",
+      "category": "자본·재무",
+      "takeaway": "금리 상승과 K-ICS 비율 회복이 공동재보험 수요 구조를 변화시키고 있다.",
+      "bullets": [
+        "금리 상승으로 부채 현가 감소→지급여력비율(K-ICS) 개선",
+        "K-ICS 회복 시 공동재보험(coinsurance) 필요성 약화 가능",
+        "향후 금리 방향성에 따라 공동재보험 활용 전략 재검토 필요"
+      ],
+      "url": "https://www.kiri.or.kr/publication/list.do?catId=28&docId=917089",
+      "date": "",
+      "collected_at": "2026-12-14"
+    },
+    {
+      "publisher": "보험연구원(KIRI)",
+      "type": "research_institute",
+      "title": "우리나라의 장수리스크와 연금보험 공급의 제약 요인",
+      "category": "고령화·헬스케어",
+      "takeaway": "국내 장수리스크 심화에도 연금보험 공급이 제약되는 구조적 원인을 분석했다.",
+      "bullets": [
+        "장수리스크(생존 기간 연장에 따른 지급 부담) 증가 추세 확인",
+        "자산-부채 미스매치·재보험 시장 미발달 등 공급 제약 요인 존재",
+        "고령화 대응 연금보험 활성화를 위한 정책·상품 설계 개선 시사"
+      ],
+      "url": "https://www.kiri.or.kr/publication/list.do?catId=28&docId=916639",
+      "date": "",
+      "collected_at": "2026-12-14"
+    },
     {
       "publisher": "보험연구원(KIRI)",
       "type": "research_institute",
@@ -240,62 +330,6 @@
       "url": "https://www.bain.com/insights/growing-stronger-not-faster-charles-wong-on-transforming-charles-and-keith-group-for-the-future-video/",
       "date": "11/11",
       "collected_at": "2026-11-16"
-    },
-    {
-      "publisher": "McKinsey",
-      "type": "consulting",
-      "title": "Could aviation at last be close to earning its wings?",
-      "category": "글로벌 동향",
-      "takeaway": "항공업은 수익성 개선에도 자본비용 미충족 구조가 지속된다.",
-      "bullets": [
-        "가치 창출 항공사 비중은 늘었으나 산업 전체 ROIC는 여전히 WACC 하회",
-        "보험사 항공 언더라이팅 시 구조적 수익성 한계 반영 필요"
-      ],
-      "url": "https://www.mckinsey.com/industries/travel/our-insights/could-aviation-at-last-be-close-to-earning-its-wings",
-      "date": "11/06",
-      "collected_at": "2026-11-09"
-    },
-    {
-      "publisher": "McKinsey",
-      "type": "consulting",
-      "title": "Suomen suuryritysten kasvumahdollisuus: välikatsaus",
-      "category": "글로벌 동향",
-      "takeaway": "핀란드 대기업의 성장 격차가 좁혀지는 긍정적 초기 신호가 포착됐다.",
-      "bullets": [
-        "1년 전 연구 대비 글로벌 동종업체와의 성장률 격차 일부 축소",
-        "핀란드어 보고서로 북유럽 로컬 기업 전략 변화 모니터링 참고 가능"
-      ],
-      "url": "https://www.mckinsey.com/fi/our-insights/suomen-suuryritysten-kasvumahdollisuus-valikatsaus",
-      "date": "11/06",
-      "collected_at": "2026-11-09"
-    },
-    {
-      "publisher": "Bain",
-      "type": "consulting",
-      "title": "Relationships First with Inflexion’s Flor Kassai",
-      "category": "자본·재무",
-      "takeaway": "PE(사모펀드) 바이아웃 딜은 경영진 신뢰 구축에 수년~10년이 걸린다.",
-      "bullets": [
-        "최고의 딜은 성사까지 10년 소요되기도 함",
-        "보험사 대체투자(PE) 심사 시 장기 관계·경영진 평가 역량이 핵심"
-      ],
-      "url": "https://www.bain.com/insights/relationships-first-with-inflexions-flor-kassai-podcast/",
-      "date": "11/03",
-      "collected_at": "2026-11-09"
-    },
-    {
-      "publisher": "Bain",
-      "type": "consulting",
-      "title": "What Consulting Teaches Founders Building in the Age of AI",
-      "category": "인슈어테크·AI",
-      "takeaway": "AI 시대 창업에서 컨설팅 출신의 구조적 사고가 경쟁 우위가 된다.",
-      "bullets": [
-        "AI 관리는 사람 관리와 유사한 프레임으로 접근 가능하다는 시각 제시",
-        "보험 디지털 혁신 인재 육성 시 컨설팅 방법론 내재화 시사"
-      ],
-      "url": "https://www.bain.com/insights/btb-What-Consulting-Teaches-Founders-Building-in-the-Age-of-AI/",
-      "date": "11/03",
-      "collected_at": "2026-11-09"
     }
   ]
 }
