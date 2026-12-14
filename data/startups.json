@@ -1,17 +1,30 @@
 {
-  "updated": "2026-12-11 19:54",
+  "updated": "2026-12-14 18:30",
   "items": [
+    {
+      "title": "Data center cooling startup Karman Industries closes $320M round backed by Google, Microsoft",
+      "url": "https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/",
+      "source": "SiliconANGLE",
+      "date": "12/11",
+      "insight": "구글·MS 지원받은 데이터센터 냉각 스타트업 3.2억달러 유치",
+      "takeaway": "구글·MS 지원받은 데이터센터 냉각 스타트업 3.2억달러 유치",
+      "bullets": [
+        "초임계 이산화탄소 활용 냉각 기술 보유",
+        "구글·마이크로소프트가 투자에 참여",
+        "Interlagos·Riot Ventures가 라운드 주도"
+      ]
+    },
     {
       "title": "ZaiNar reels in $190M to track robots’ location with wireless networks",
       "url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
       "source": "SiliconANGLE",
       "date": "12/11",
-      "insight": "무선 네트워크 기반 로봇 위치추적 스타트업 ZaiNar, 1900억 대형 투자 유치",
-      "takeaway": "무선 네트워크 기반 로봇 위치추적 스타트업 ZaiNar, 1900억 대형 투자 유치",
+      "insight": "무선망 기반 로봇 위치추적 스타트업 1.9억달러 대규모 유치",
+      "takeaway": "무선망 기반 로봇 위치추적 스타트업 1.9억달러 대규모 유치",
       "bullets": [
-        "ZaiNar, 무선망으로 로봇 위치 추적하는 소프트웨어 보유",
-        "1억 9000만 달러 규모 펀딩 성공",
-        "著名 VC 스티브 저벳슨 참여"
+        "무선 네트워크로 로봇 위치 추적하는 소프트웨어",
+        "1억9천만달러 펀딩 유치 성공",
+        "저명 VC 스티브 저벳슨 참여"
       ]
     },
     {
@@ -19,12 +32,12 @@
       "url": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
       "source": "SiliconANGLE",
       "date": "12/11",
-      "insight": "AI 에이전트 보안 스타트업 Runlayer, 빅테크 투자자 참여로 900억 조달",
-      "takeaway": "AI 에이전트 보안 스타트업 Runlayer, 빅테크 투자자 참여로 900억 조달",
+      "insight": "에이전틱 AI 보안 스타트업, 빅테크 임원진 참여로 9천만달러 조달",
+      "takeaway": "에이전틱 AI 보안 스타트업, 빅테크 임원진 참여로 9천만달러 조달",
       "bullets": [
-        "AI 보안 스타트업 Runlayer, 9000만 달러 유치",
-        "ICONIQ, Khosla, 마이크로소프트 주요 인사 참여",
-        "에이전틱 AI 보안 분야 주목도 상승"
+        "AI 에이전틱 보안 분야 스타트업 Runlayer",
+        "Iconiq·Khosla 및 MS 인사들이 투자 참여",
+        "9천만달러 펀딩 라운드 완료"
       ]
     },
     {
@@ -32,12 +45,12 @@
       "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
       "source": "SiliconANGLE",
       "date": "12/10",
-      "insight": "ERP 업그레이드 가속화 AI 툴 Conduct, 시리즈B로 유니콘 등극",
-      "takeaway": "ERP 업그레이드 가속화 AI 툴 Conduct, 시리즈B로 유니콘 등극",
+      "insight": "ERP 업그레이드 가속 AI 툴링 스타트업, 유니콘 등극 및 1억달러 유치",
+      "takeaway": "ERP 업그레이드 가속 AI 툴링 스타트업, 유니콘 등극 및 1억달러 유치",
       "bullets": [
-        "Conduct AI, 1억 달러 시리즈B 조달",
-        "기업가치 13억 5000만 달러 달성",
-        "ICONIQ이 이번 라운드 단독 리드"
+        "기업가치 13.5억달러로 유니콘 달성",
+        "ICONIQ 주도 시리즈 B 1억달러 조달",
+        "ERP 업그레이드 속도화 솔루션 제공"
       ]
     },
     {
@@ -45,38 +58,12 @@
       "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
       "source": "SiliconANGLE",
       "date": "12/10",
-      "insight": "이미지 AI 선도 Black Forest Labs, 로봇 학습 연구소 Mimic 인수로 영역 확장",
-      "takeaway": "이미지 AI 선도 Black Forest Labs, 로봇 학습 연구소 Mimic 인수로 영역 확장",
+      "insight": "FLUX 모델 개발사 Black Forest, 로봇 학습 연구소 Mimic 인수",
+      "takeaway": "FLUX 모델 개발사 Black Forest, 로봇 학습 연구소 Mimic 인수",
       "bullets": [
-        "Black Forest Labs, FLUX 오픈소스 AI 모델로 유명",
-        "취리히 기반 로봇 학습 연구소 Mimic Robotics 인수",
-        "차세대 학습 시스템 구축 목표"
-      ]
-    },
-    {
-      "title": "Vibe coding startup Hercules raises $41M in funding",
-      "url": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/",
-      "source": "SiliconANGLE",
-      "date": "12/10",
-      "insight": "기업용 바이브 코딩 플랫폼 Hercules, General Catalyst 주도로 410억 조달",
-      "takeaway": "기업용 바이브 코딩 플랫폼 Hercules, General Catalyst 주도로 410억 조달",
-      "bullets": [
-        "Hercules, 기업 대상 바이브 코딩 플랫폼 운영",
-        "4100만 달러 시리즈A 완료",
-        "General Catalyst가 라운드 리드"
-      ]
-    },
-    {
-      "title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
-      "url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
-      "source": "SiliconANGLE",
-      "date": "12/09",
-      "insight": "중요 인프라·AI 에이전트 보호 전문 Xage Security, 650억 추가 투자 유치",
-      "takeaway": "중요 인프라·AI 에이전트 보호 전문 Xage Security, 650억 추가 투자 유치",
-      "bullets": [
-        "Xage, 제로트러스트 기반 신원 보안 플랫폼 운영",
-        "6500만 달러 펀딩 발표",
-        "핵심 인프라 및 AI 에이전트 보호에 특화"
+        "Black Forest Labs는 FLUX 오픈소스 AI 모델로 유명",
+        "취리히 기반 로봇 학습 연구소 Mimic 인수",
+        "차세대 학습 시스템 구축이 목표"
       ]
     }
   ]
