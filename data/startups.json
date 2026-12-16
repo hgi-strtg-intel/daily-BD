@@ -1,82 +1,82 @@
 {
-  "updated": "2026-12-16 00:24",
+  "updated": "2026-12-16 18:30",
   "items": [
+    {
+      "title": "Aurascape nabs $55M to secure enterprise AI applications",
+      "url": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
+      "source": "SiliconANGLE",
+      "date": "12/16",
+      "insight": "엔터프라이즈 AI 앱 보안 스타트업, 5500만 달러 투자 유치",
+      "takeaway": "엔터프라이즈 AI 앱 보안 스타트업, 5500만 달러 투자 유치",
+      "bullets": [
+        "Seligman Ventures·Mayfield 주도 5500만 달러 투자",
+        "Menlo Ventures 등 추가 참여",
+        "엔터프라이즈 AI 애플리케이션 보안 전문"
+      ]
+    },
+    {
+      "title": "Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior",
+      "url": "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/",
+      "source": "SiliconANGLE",
+      "date": "12/16",
+      "insight": "LLM 역설계로 AI 행동 이해, 2억 달러 시리즈C 대규모 유치",
+      "takeaway": "LLM 역설계로 AI 행동 이해, 2억 달러 시리즈C 대규모 유치",
+      "bullets": [
+        "LLM 역설계로 모델 작동 방식 설명",
+        "2억 달러 시리즈C 라운드 완료",
+        "AI 안전성 향상이 핵심 목표"
+      ]
+    },
+    {
+      "title": "AI safety specialist Irregular closes $200M investment",
+      "url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+      "source": "SiliconANGLE",
+      "date": "12/15",
+      "insight": "AI 모델 보안 전문 Irregular, 2억 달러 시리즈B 조달",
+      "takeaway": "AI 모델 보안 전문 Irregular, 2억 달러 시리즈B 조달",
+      "bullets": [
+        "Greenoaks 주도 2억 달러 시리즈B",
+        "AI 랩의 모델 보안 지원 전문",
+        "AI 안전 분야 대형 투자 연속 발생"
+      ]
+    },
+    {
+      "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+      "url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+      "source": "SiliconANGLE",
+      "date": "12/15",
+      "insight": "피싱 방어 스타트업 Doppel, 유니콘 등극 후 1.5억 달러 유치",
+      "takeaway": "피싱 방어 스타트업 Doppel, 유니콘 등극 후 1.5억 달러 유치",
+      "bullets": [
+        "기업 가치 12억 5000만 달러 평가",
+        "1억 5000만 달러 신규 자금 확보",
+        "사람·AI 에이전트 소셜엔지니어링 방어"
+      ]
+    },
+    {
+      "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+      "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+      "source": "SiliconANGLE",
+      "date": "12/15",
+      "insight": "AI 에이전트 스웜 스타트업, 1억 8000만 달러로 유니콘 달성",
+      "takeaway": "AI 에이전트 스웜 스타트업, 1억 8000만 달러로 유니콘 달성",
+      "bullets": [
+        "기업 가치 10억 달러 이상 평가",
+        "1억 8000만 달러 투자 유치",
+        "WSJ이 해당 라운드 소식 보도"
+      ]
+    },
     {
       "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist",
       "url": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/",
       "source": "SiliconANGLE",
       "date": "12/15",
-      "insight": "AI의 사상적 획일화 문제에 도전하는 스타트업 등장",
-      "takeaway": "AI의 사상적 획일화 문제에 도전하는 스타트업 등장",
+      "insight": "AI의 사상 획일화 문제 해결을 위한 초기 스타트업 주목",
+      "takeaway": "AI의 사상 획일화 문제 해결을 위한 초기 스타트업 주목",
       "bullets": [
-        "AI 스타트업 Aesona, 620만 달러 시드 투자 유치",
-        "AI가 인간의 사고 다양성을 억압한다는 문제의식",
-        "공동창업자 Ian Huang이 AI 최대 문제로 지적"
-      ]
-    },
-    {
-      "title": "Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste",
-      "url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
-      "source": "SiliconANGLE",
-      "date": "12/15",
-      "insight": "AI 로봇으로 유기성 폐기물 내 플라스틱 선별, 환경 솔루션 주목",
-      "takeaway": "AI 로봇으로 유기성 폐기물 내 플라스틱 선별, 환경 솔루션 주목",
-      "bullets": [
-        "Grip Robotics, 300만 달러 투자 유치 발표",
-        "AI 로봇으로 유기성 폐기물서 플라스틱 분리",
-        "폐기물 분류 자동화로 환경 오염 저감 목표"
-      ]
-    },
-    {
-      "title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
-      "url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
-      "source": "SiliconANGLE",
-      "date": "12/15",
-      "insight": "존폐 위기 넘긴 개발자 플랫폼 Freebuff, 1,330만 달러로 재기",
-      "takeaway": "존폐 위기 넘긴 개발자 플랫폼 Freebuff, 1,330만 달러로 재기",
-      "bullets": [
-        "Freebuff, 1,330만 달러 투자로 재기 성공",
-        "AI 코딩 도구 확산으로 개발자 행동 변화 반영",
-        "Claude Code·Cursor 등 '바이브 코딩' 트렌드 언급"
-      ]
-    },
-    {
-      "title": "AI health unicorn Huma pivots to physical AI with robotics startup Narvo",
-      "url": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/",
-      "source": "SiliconANGLE",
-      "date": "12/15",
-      "insight": "디지털 헬스 유니콘 Huma, 로보틱스로 사업 영역 확장 전환",
-      "takeaway": "디지털 헬스 유니콘 Huma, 로보틱스로 사업 영역 확장 전환",
-      "bullets": [
-        "영국 헬스 유니콘 Huma, 로보틱스 스타트업 Narvo에 투자",
-        "AI 헬스케어 OS에서 피지컬 AI로 피벗 선언",
-        "Narvo는 로보틱스 분야 신규 스타트업"
-      ]
-    },
-    {
-      "title": "360Learning acquires Simbel to automate the administration of in-person training",
-      "url": "https://siliconangle.com/2026/12/15/360learning-acquires-simbel-to-automate-the-administration-of-in-person-training/",
-      "source": "SiliconANGLE",
-      "date": "12/15",
-      "insight": "LMS 기업 360Learning, 오프라인 교육 관리 자동화로 영역 확장",
-      "takeaway": "LMS 기업 360Learning, 오프라인 교육 관리 자동화로 영역 확장",
-      "bullets": [
-        "360Learning이 파리 스타트업 Simbel 인수",
-        "Simbel은 2021년 설립된 교육 관리 스타트업",
-        "대면 교육 행정 자동화가 인수 목적"
-      ]
-    },
-    {
-      "title": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
-      "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
-      "source": "SiliconANGLE",
-      "date": "12/15",
-      "insight": "Perplexity AI, 엔비디아 투자·350억 달러 밸류로 AI 검색 선두 입증",
-      "takeaway": "Perplexity AI, 엔비디아 투자·350억 달러 밸류로 AI 검색 선두 입증",
-      "bullets": [
-        "Perplexity AI, 엔비디아로부터 신규 투자 유치",
-        "기업 가치 350억 달러로 평가받아",
-        "자율 에이전트 베팅 및 인상적인 매출 성과 공개"
+        "620만 달러 초기 투자 유치",
+        "AI로 인한 의견 다양성 붕괴 문제 타겟",
+        "공동창업자 CEO가 핵심 문제의식 직접 피력"
       ]
     }
   ]
